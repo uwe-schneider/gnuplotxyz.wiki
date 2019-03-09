@@ -17,7 +17,7 @@ Uwe A. Schneider
 
 # Credits
 
-This software interface was largely developed by [Uwe Schneider ](https://www.fnu.uni-hamburg.de/en/staff/schneider.html).  Credit goes to [Bruce McCarl](http://agecon2.tamu.edu/people/faculty/mccarl-bruce/) who initiated the project and did some initial programming and to [Thomas Rutherford](http://www.mpsge.org/inclib/tools.htm). Tom's existing gnuplot interface provided useful guidance. Additional contributions were made by Michael Bussieck and Armin Pruessner from [GAMS Development Corporation](https://www.gams.com/). Thanks also to Hans-Bernhard Broeker from the [Gnuplot](http://www.gnuplot.info/)team.
+This software interface was largely developed by [Uwe Schneider ](https://www.fnu.uni-hamburg.de/en/staff/schneider.html). Credit goes also to [Bruce McCarl](http://agecon2.tamu.edu/people/faculty/mccarl-bruce/) who initiated the project and did some initial programming and to [Thomas Rutherford](http://www.mpsge.org/inclib/tools.htm). Tom's existing gnuplot interface provided useful guidance. Additional contributions were made by Michael Bussieck and Armin Pruessner from [GAMS Development Corporation](https://www.gams.com/). Thanks also to Hans-Bernhard Broeker from the [Gnuplot](http://www.gnuplot.info/)team.
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
@@ -25,38 +25,45 @@ There is (almost) no technical support. Bug reports/fixes are welcome.
 
 # Description
 
-Gnuplotxyz.gms allows users to plot data from GAMS runs in GNUPLOT .  It is somewhat similar to the GNUPLOT interface created by Thomas Rutherford . 
+Gnuplotxyz.gms allows users to plot data from GAMS runs in GNUPLOT. 
 
-Gnuplotxyz.gms is user friendly as only one single line is needed to produce a good plot. Nevertheless, many of the default options can be changed by using optional statements as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
+Gnuplotxyz.gms is user friendly as only one single line is needed to produce a plot. Nevertheless, many of the default options can be changed by using [optional statements](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#options) as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
 
 ([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
 
 # Download and Installation  
 
-Download and install the latest version of gnuplot for windows from [http://www.gnuplot.info/download.html](http://www.gnuplot.info/download.html). When installing make sure to select the option "Add application directory to your PATH environment variable". (see below)
+Download and install the latest version of gnuplot for windows from [http://www.gnuplot.info/download.html](http://www.gnuplot.info/download.html). When installing make sure that the option "Add application directory to your PATH environment variable" is selected. (see below)
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/instructions/pathvariable.png)
 
-Copy the file  gnuplotxyz.gms to the .\inclib subdirectory of your GAMS system directory.
+Copy the file gnuplotxyz.gms to the .\inclib subdirectory of your GAMS system directory.
 
 ([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
 
 # 2D Plot Syntax  
-## 2D Plot - No loop, no histogram
+## 2D Line and other plots (no histograms)  
 
-The data to be graphed as 2D-plot must be contained in a three dimensional parameter (a parameter which has three sets/indexes/dimensions). The number of elements in the first argument determines the number of different lines in a plot. The number of elements in the second argument determines the number of points on a particular line. The order of elements in the second index determines how the different data points pertaining to one line are connected. The remaining argument (third index) must contain at least two set elements of which one represents the x-axis and a second the y-axis coordinates. If you choose styles with error bars you may need to give additional values (see examples).
+The data to be graphed as 2D-plot must be contained in a three-dimensional parameter, i.e. a parameter which has three indexes. The elements in the first argument determine different lines in a plot. The elements in the second argument determine the points of each line. The order of elements in the second index determines how the different data points pertaining to one line are connected. The remaining argument (third index) must contain at least two elements of which one depicts the x-axis and another one the y-axis. If you choose styles with error bars you may need to give additional values (see examples).
 
-minimum syntax
-$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element>
+Required syntax
+
+`$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element>`
 
 multiple plots in sequence with custom formatting
-[$setglobal < global variable name> < value>]
-[$setglobal < global variable name> <value>]
-$libinclude gnuplotxyz < parameter name> <xaxis element> <yaxis element>
-[$setglobal < global variable name> <value>]
-[$libinclude gnuplotxyz < parameter name> <xaxis element> <yaxis element>]
 
-## 2D - No loop, special styles
+`[$setglobal < global variable name> < value>]`
+
+`[$setglobal < global variable name> <value>]`
+
+`$libinclude gnuplotxyz < parameter name> <xaxis element> <yaxis element>`
+
+`[$setglobal < global variable name> <value>]`
+
+`[$libinclude gnuplotxyz < parameter name> <xaxis element> <yaxis element>]`
+
+
+## 2D - Special styles
 
 Note, depending on how many data columns will be provided, gnuplot may use different calculations (see errorlines, errorbars)
 
@@ -64,38 +71,56 @@ Note, depending on how many data columns will be provided, gnuplot may use diffe
 
 Applies automatically to parameters with 2 indexes. Only use one argument after $libinclude gnuplotxyz!
 
-[$setglobal gp_hist "clustered gap 2"]
-[$setglobal gp_hist "rowstacked"]
-[$setglobal gp_hist "columnstacked"]
-$libinclude gnuplotxyz < parameter name>
+`[$setglobal gp_hist "clustered gap 2"]`
+
+`[$setglobal gp_hist "rowstacked"]`
+
+`[$setglobal gp_hist "columnstacked"]`
+
+`$libinclude gnuplotxyz < parameter name>`
+
 
 ### histograms with 3 dimensions
 
 Applies automatically to parameters with 3 indexes and one argument after $libinclude gnuplotxyz.
 
-$libinclude gnuplotxyz < parameter name>
+`$libinclude gnuplotxyz < parameter name>`
+
 xerrorlines, xerrorbars
 
-$setglobal gp_style " xerrorlines"
-$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xdelta>
+`$setglobal gp_style " xerrorlines"`
+
+`$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xdelta>`
+
 or
-$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xlowvalue> <xhighvalue>
+
+`$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xlowvalue> <xhighvalue>`
+
 yerrorlines, yerrorbars
 
-$setglobal gp_style " yerrorbars"
-$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <ydelta>
-or
-$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <ylowvalue> <yhighvalue>
-candlesticks (Note: low value < opening value < closing value < high value)
+`$setglobal gp_style "yerrorbars"`
 
-$setglobal gp_style "candlesticks"
-$libinclude gnuplotxyz < parameter name> <xvalue> <opening value> <low value> <high value> <closing value>
+`$libinclude gnuplotxyz <parameter name> <xvalue> <yvalue> <ydelta>`
+
+or
+
+`$libinclude gnuplotxyz <parameter name> <xvalue> <yvalue> <ylowvalue> <yhighvalue>`
+
+candlesticks (Note: low value <opening value <closing value <high value)
+
+`$setglobal gp_style "candlesticks"`
+
+`$libinclude gnuplotxyz <parameter name> <xvalue> <opening value> <low value> <high value> <closing value>`
+
 xyerrorlines,xyerrorbars
 
-$setglobal gp_style " xyerrorlines"
-$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xdelta> <ydelta>
+`$setglobal gp_style " xyerrorlines"`
+
+`$libinclude gnuplotxyz <parameter name> <xvalue> <yvalue> <xdelta> <ydelta>`
+
 or
-$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xlowvalue> <xhighvalue> <ylowvalue> <yhighvalue>
+
+`$libinclude gnuplotxyz <parameter name> <xvalue> <yvalue> <xlowvalue> <xhighvalue> <ylowvalue> <yhighvalue>`
 
 ## 2D - Loop
 
@@ -144,6 +169,7 @@ After loop:
 [$setglobal gp_loop3  no]
 [$setglobal gp_loop4  no]
 
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
 
 # Examples
 
@@ -169,6 +195,7 @@ TextLabels (html, ppt)
 
 new Function plots (html )
 
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
  
 # Options
 
@@ -258,6 +285,7 @@ Step3: Modify "gnuplot.inp" and/or "gnuplot.dat" and test by running "test.gms"
 
 Step4: If you found out how "gnuplot.inp" and/or "gnuplot.dat" should be changed, modify statements in "gnuplotxyz.gms" to produce the desired content in  "gnuplot.inp" and/or "gnuplot.dat"
 
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
  
 # Legal Notice 
 
