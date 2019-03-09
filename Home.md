@@ -10,10 +10,10 @@ Uwe A. Schneider
 * [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#description)
 * [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#download-and-installation)
 * [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#2d-plot-syntax)
-* 3D Syntax
-* Examples
-* Options
-* Modification
+* [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#3d-syntax)
+* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#examples)
+* [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#options)
+* [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#modification)
 
 # Credits
 
@@ -117,7 +117,9 @@ After loop:
 [$setglobal gp_loop3  no]
 [$setglobal gp_loop4  no]
 
-## 3D Syntax  ([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+
+## 3D Syntax  
 ## 3D - No loop
 
 The data to be graphed as 3D-plot must be contained in a four dimensional parameter (a parameter which has four sets/indexes/dimensions).  The number of elements in the first argument determines the number of different planes in a plot.  The number of elements in the second argument determines the number of x-axis values. The number of elements in the third argument determines the number of y-axis values. The order of the elements in the second and third index determines how the different data points pertaining to one plane are connected. The remaining argument (fourth index) must contain at least three set elements of which one represents the x-axis, another one the y-axis coordinate, and a third one the z-axis coordinate.
@@ -143,6 +145,121 @@ After loop:
 [$setglobal gp_loop4  no]
 
 
+# Examples
+
+2D (html, ppt)
+
+2D Histograms (html, ppt)
+
+3 dimensional 2D Histograms (html, ppt)
+
+assign some elements of 2D Histograms to second y (y2) axis (html)
+
+2D Mixed Styles (html)
+
+2D Fix Line Color (html, ppt)
+
+2D Fill Space between lines (html, ppt)
+
+2D Loop (may not be suitable for all ages ;)
+
+3D (html)
+
+TextLabels (html, ppt)
+
+new Function plots (html )
+
+ 
+# Options
+
+Through use of global variables, the format of the plot can be changed. If it doesn't work at all or not as you intended, you can examine gnuplotxyz.gms to find out how it is used and to fix the problem.
+Non-windows terminals
+
+gp_term wxt   
+
+other terminal types include emf, gif, .. some options will not work properly with non-windows terminals
+User Supplied Options
+
+(these form entire lines befoe the plot statement in the gnuplot.inp file)
+
+gp_option_1, ..., gp_option_4
+Key
+
+gp_key, gp_keytitle, gp_keybox, gp_keyopt
+Style
+
+gp_color, gp_title, gp_size
+
+gp_style, gp_fill, gp_rectangle, gp_hist
+
+gp_lwidth, gp_pointsz
+
+gp_grid, gp_xgrid, gp_ygrid
+
+gp_zeroax, gp_xzeroax, gp_yzeroax
+
+gp_border, gp_borddim
+
+gp_bmargin, gp_tmargin, gp_rmargin, gp_lmargin (for manually specifying margins)
+
+gp_l1style .. gp_l16style
+
+gp_l1axes .. gp_l16axes
+
+gp_lw_1, ... gp_lw_16 (for specifying the width of individual lines)
+
+gp_lc_1 .. gp_lc_16 (see available color names )
+
+gp_fixcolor_set  (for keeping the same color over a set)
+Axis
+
+gp_x2axis, gp_y2axis
+
+gp_label, gp_xlabel, gp_ylabel, gp_zlabel, gp_x2label, gp_y2label
+
+gp_ymin (useful when using a 2nd y-axis through y2scale)
+
+gp_y2scale
+
+gp_xrange, gp_yrange, gp_x2range, gp_y2range,
+
+gp_tics, gp_xtics, gp_ytics, gp_xinc, gp_yinc
+
+gp_logscale
+Data
+
+gp_supzero
+
+gp_zeroend
+Text Labels
+
+gp_label_1   ...  gp_label_9
+Resetting
+
+gp_resetstyle
+
+gp_resetaxis
+
+# Modification
+
+Modifications of gnuplotxyz.gms may be necessary a) to implement additional plotting features and b) to fix bugs. The best way to fix a problem is to work backwards.
+
+Step1
+Open and examine the files "gnuplot.inp" and "gnuplot.dat" and determine a) wanted or b) misspecified commands/data (use gnuplot documentation if necessary)
+
+Step2: Create a new file, i.e. "test.gms", in the same directory where "gnuplot.inp" and "gnuplot.dat" are put. The file should have the following content:
+
+execute 'if exist gnuplot.ini del gnuplot.ini >nul';
+execute 'copy gnuplot.inp gnuplot.ini >nul';
+$if     "%system.filesys%" == "MS95"   execute '"%gams.sysdir%inclib\callgplt.bat" x %gams.sysdir%';
+$if     "%system.filesys%" == "MSNT"   execute '"%gams.sysdir%inclib\callgplt.bat" x';
+
+Step3: Modify "gnuplot.inp" and/or "gnuplot.dat" and test by running "test.gms"
+
+Step4: If you found out how "gnuplot.inp" and/or "gnuplot.dat" should be changed, modify statements in "gnuplotxyz.gms" to produce the desired content in  "gnuplot.inp" and/or "gnuplot.dat"
+
+ 
+# Legal Notice 
 
 
 
