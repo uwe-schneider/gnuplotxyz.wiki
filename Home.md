@@ -7,13 +7,13 @@ A Windows based GAMS Interface to GNUPLOT
 Uwe A. Schneider
 
 * Credits
-* [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#description)
-* [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#download-and-installation)
-* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#2d-plot-syntax)
-* [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#3d-syntax)
-* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#examples)
-* [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#options)
-* [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#modification)
+* [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/#description)
+* [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
+* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)
+* [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
+* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
+* [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
+* [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#modification)
 
 # Credits
 
@@ -21,15 +21,15 @@ This software interface was largely developed by [Uwe Schneider ](https://www.fn
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 # Description
 
 Gnuplotxyz.gms allows users to plot data from GAMS runs in GNUPLOT. 
 
-Gnuplotxyz.gms is user friendly as only one single line is needed to produce a plot. Nevertheless, many of the default options can be changed by using [optional statements](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/_edit#options) as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
+Gnuplotxyz.gms is user friendly as only one single line is needed to produce a plot. Nevertheless, many of the default options can be changed by using [optional statements](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options) as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 # Download and Installation  
 
@@ -39,7 +39,7 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 
 2) Copy the file [gnuplotxyz.gms](https://github.com/uwe-schneider/gnuplotxyz/blob/master/gnuplotxyz.gms) to the .\inclib subdirectory of your GAMS system directory.
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 # 2D Plot Syntax  
 ## 2D Line and other plots (no histograms)  
@@ -142,7 +142,7 @@ After loop:
 [$setglobal gp_loop3  no]
 [$setglobal gp_loop4  no]
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 ## 3D Syntax  
 ## 3D - No loop
@@ -169,7 +169,7 @@ After loop:
 [$setglobal gp_loop3  no]
 [$setglobal gp_loop4  no]
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 # Examples
 
@@ -195,7 +195,7 @@ TextLabels (html, ppt)
 
 new Function plots (html )
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
  
 # Options
 
@@ -285,7 +285,7 @@ Step3: Modify "gnuplot.inp" and/or "gnuplot.dat" and test by running "test.gms"
 
 Step4: If you found out how "gnuplot.inp" and/or "gnuplot.dat" should be changed, modify statements in "gnuplotxyz.gms" to produce the desired content in  "gnuplot.inp" and/or "gnuplot.dat"
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/_new#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
  
 # Legal Notice 
 
