@@ -17,7 +17,7 @@ Uwe A. Schneider
 
 # Credits
 
-This software interface was largely developed by [Uwe Schneider ](https://www.fnu.uni-hamburg.de/en/staff/schneider.html). Credit goes also to [Bruce McCarl](http://agecon2.tamu.edu/people/faculty/mccarl-bruce/) who initiated the project and did some initial programming and to [Thomas Rutherford](http://www.mpsge.org/inclib/tools.htm). Tom's existing gnuplot interface provided useful guidance. Additional contributions were made by Michael Bussieck and Armin Pruessner from [GAMS Development Corporation](https://www.gams.com/). Thanks also to Hans-Bernhard Broeker from the [Gnuplot](http://www.gnuplot.info/)team.
+This software interface was largely developed by [Uwe Schneider ](https://www.fnu.uni-hamburg.de/en/staff/schneider.html). Credit goes also to [Bruce McCarl](http://agecon2.tamu.edu/people/faculty/mccarl-bruce/) who initiated the project and did some initial programming and to [Thomas Rutherford](http://www.mpsge.org/inclib/tools.htm). Tom's existing gnuplot interface provided useful guidance. Additional contributions were made by Michael Bussieck and Armin Pruessner from [GAMS Development Corporation](https://www.gams.com/). Thanks also to Hans-Bernhard Broeker from the [Gnuplot](http://www.gnuplot.info/) team.
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
@@ -63,13 +63,13 @@ multiple plots in sequence with custom formatting
 `[$libinclude gnuplotxyz < parameter name> <xaxis element> <yaxis element>]`
 
 
-## 2D - Special styles
+## 2D - Histograms
 
 Note, depending on how many data columns will be provided, gnuplot may use different calculations (see errorlines, errorbars)
 
-### histograms with 2 dimensions
+### histograms using 2 indexes
 
-Applies automatically to parameters with 2 indexes. Only use one argument after $libinclude gnuplotxyz!
+Applies automatically to parameters with 2 indexes. Only use one argument after `$libinclude gnuplotxyz`
 
 `[$setglobal gp_hist "clustered gap 2"]`
 
@@ -80,21 +80,21 @@ Applies automatically to parameters with 2 indexes. Only use one argument after 
 `$libinclude gnuplotxyz < parameter name>`
 
 
-### histograms with 3 dimensions
+### new histograms using 3 indexes
 
-Applies automatically to parameters with 3 indexes and one argument after $libinclude gnuplotxyz.
+Applies automatically to parameters with 3 indexes and one argument after `$libinclude gnuplotxyz`. If each index contains rather many elements than the plot will not look nice.
 
-`$libinclude gnuplotxyz < parameter name>`
+`$libinclude gnuplotxyz <parameter name>`
 
 xerrorlines, xerrorbars
 
 `$setglobal gp_style " xerrorlines"`
 
-`$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xdelta>`
+`$libinclude gnuplotxyz <parameter name> <xvalue> <yvalue> <xdelta>`
 
 or
 
-`$libinclude gnuplotxyz < parameter name> <xvalue> <yvalue> <xlowvalue> <xhighvalue>`
+`$libinclude gnuplotxyz <parameter name> <xvalue> <yvalue> <xlowvalue> <xhighvalue>`
 
 yerrorlines, yerrorbars
 
@@ -125,75 +125,98 @@ or
 ## 2D - Loop
 
 Outside (above) loops:
-$libinclude gnuplotxyz
-[$setglobal gp_loop1  <setname1>]
-[$setglobal gp_loop2  <setname2>]
-[$setglobal gp_loop3  <setname3>]
-[$setglobal gp_loop4  <setname4>]
+
+`$libinclude gnuplotxyz`
+
+`[$setglobal gp_loop1  <setname1>]`
+
+`[$setglobal gp_loop2  <setname2>]`
+
+`[$setglobal gp_loop3  <setname3>]`
+
+`[$setglobal gp_loop4  <setname4>]`
+
 The statements in square brackets above are optional. If used, the title of the graph will show the current element of the loop. You can "unset" the values of these variables by assigning "no" or "0" (see below).
 
 
 Inside loops:
-$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element>
+
+`$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element>`
 
 After loop:
-[$setglobal gp_loop1  no]
-[$setglobal gp_loop2  no]
-[$setglobal gp_loop3  no]
-[$setglobal gp_loop4  no]
+
+`[$setglobal gp_loop1  no]`
+
+`[$setglobal gp_loop2  no]`
+
+`[$setglobal gp_loop3  no]`
+
+`[$setglobal gp_loop4  no]`
+
 
 ([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 ## 3D Syntax  
 ## 3D - No loop
 
-The data to be graphed as 3D-plot must be contained in a four dimensional parameter (a parameter which has four sets/indexes/dimensions).  The number of elements in the first argument determines the number of different planes in a plot.  The number of elements in the second argument determines the number of x-axis values. The number of elements in the third argument determines the number of y-axis values. The order of the elements in the second and third index determines how the different data points pertaining to one plane are connected. The remaining argument (fourth index) must contain at least three set elements of which one represents the x-axis, another one the y-axis coordinate, and a third one the z-axis coordinate.
+The data to be graphed as 3D-plot must be contained in a four-dimensional parameter, i.e. a parameter with four indexes. The elements in the first argument determine the different planes in a plot. The elements in the second argument determine the number of x-axis values. The number of elements in the third argument determines the number of y-axis values. The order of the elements in the second and third index determines how the different data points pertaining to one plane are connected. The remaining argument (fourth index) must contain at least three set elements of which one represents the x-axis, another one the y-axis coordinate, and a third one the z-axis coordinate.
 
-$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element> <zaxis element>
+`$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element> <zaxis element>`
+
 ## 3D - Loop
 
 Outside (above) loops:
-$libinclude gnuplotxyz 
-[$setglobal gp_loop1  <setname1>]
-[$setglobal gp_loop2  <setname2>]
-[$setglobal gp_loop3  <setname3>]
-[$setglobal gp_loop4  <setname4>]
+`$libinclude gnuplotxyz`
+
+`[$setglobal gp_loop1  <setname1>]`
+
+`[$setglobal gp_loop2  <setname2>]`
+
+`[$setglobal gp_loop3  <setname3>]`
+
+`[$setglobal gp_loop4  <setname4>]`
+
 The statements in square brackets above are optional. If used, the title of the graph will show the current element of the loop. You can "unset" the values of these variables by assigning "no" or "0" (see below).
 
 Inside loops:
-$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element> <zaxis element>
+
+`$libinclude gnuplotxyz <parameter name> <xaxis element> <yaxis element> <zaxis element>`
 
 After loop:
-[$setglobal gp_loop1  no]
-[$setglobal gp_loop2  no]
-[$setglobal gp_loop3  no]
-[$setglobal gp_loop4  no]
+`[$setglobal gp_loop1  no]`
+
+`[$setglobal gp_loop2  no]`
+
+`[$setglobal gp_loop3  no]`
+
+`[$setglobal gp_loop4  no]`
+
 
 ([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
 
 # Examples
 
-2D (html, ppt)
+2D
 
-2D Histograms (html, ppt)
+2D Histograms
 
-3 dimensional 2D Histograms (html, ppt)
+3 dimensional 2D Histograms
 
-assign some elements of 2D Histograms to second y (y2) axis (html)
+assign some elements of 2D Histograms to second y (y2) axis
 
-2D Mixed Styles (html)
+2D Mixed Styles
 
-2D Fix Line Color (html, ppt)
+2D Fix Line Color
 
-2D Fill Space between lines (html, ppt)
+2D Fill Space between lines
 
 2D Loop (may not be suitable for all ages ;)
 
-3D (html)
+3D
 
-TextLabels (html, ppt)
+TextLabels
 
-new Function plots (html )
+new Function plots
 
 ([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
  
@@ -202,7 +225,7 @@ new Function plots (html )
 Through use of global variables, the format of the plot can be changed. If it doesn't work at all or not as you intended, you can examine gnuplotxyz.gms to find out how it is used and to fix the problem.
 Non-windows terminals
 
-gp_term wxt   
+`gp_term wxt`   
 
 other terminal types include emf, gif, .. some options will not work properly with non-windows terminals
 User Supplied Options
