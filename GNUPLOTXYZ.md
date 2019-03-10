@@ -11,7 +11,7 @@ Uwe A. Schneider
 * [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
 * [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)
 * [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
-* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
+* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/GNUPLOTXYZ/_edit#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
 * [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#modification)
 
