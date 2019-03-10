@@ -11,7 +11,7 @@ Uwe A. Schneider
 * [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
 * [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)
 * [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
-* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/GNUPLOTXYZ/#examples)
+* [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
 * [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#modification)
 
@@ -21,7 +21,7 @@ This software interface was largely developed by [Uwe Schneider ](https://www.fn
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
-([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms))
+([back to top](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms) [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples))
 
 # Description
 
