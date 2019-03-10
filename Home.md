@@ -9,7 +9,7 @@ Uwe A. Schneider
 * Credits
 * [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/#description)
 * [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
-* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)
+* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#syntax)
 * [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
@@ -21,7 +21,7 @@ This software interface was largely developed by [Uwe Schneider ](https://www.fn
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Description
 
@@ -42,7 +42,11 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Syntax  
-## 2D Line and other plots (no histograms)  
+## 2D plots
+
+Note, depending on how many data columns will be provided, gnuplot may use different calculations (see errorlines, errorbars)
+
+### 2D Line and other plots (no histograms)  
 
 The data to be graphed as 2D-plot must be contained in a three-dimensional parameter, i.e. a parameter which has three indexes. The elements in the first argument determine different lines in a plot. The elements in the second argument determine the points of each line. The order of elements in the second index determines how the different data points pertaining to one line are connected. The remaining argument (third index) must contain at least two elements of which one depicts the x-axis and another one the y-axis. If you choose styles with error bars you may need to give additional values (see examples).
 
@@ -62,12 +66,7 @@ multiple plots in sequence with custom formatting
 
 `[$libinclude gnuplotxyz < parameter name> <xaxis element> <yaxis element>]`
 
-
-## 2D - Histograms
-
-Note, depending on how many data columns will be provided, gnuplot may use different calculations (see errorlines, errorbars)
-
-### histograms using 2 indexes
+### 2D histograms using 2 indexes
 
 Applies automatically to parameters with 2 indexes. Only use one argument after `$libinclude gnuplotxyz`
 
@@ -80,7 +79,7 @@ Applies automatically to parameters with 2 indexes. Only use one argument after 
 `$libinclude gnuplotxyz < parameter name>`
 
 
-### new histograms using 3 indexes
+### 2D new histograms using 3 indexes
 
 Applies automatically to parameters with 3 indexes and one argument after `$libinclude gnuplotxyz`. If each index contains rather many elements than the plot will not look nice.
 
