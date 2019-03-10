@@ -9,7 +9,7 @@ Uwe A. Schneider
 * Credits
 * [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/#description)
 * [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
-* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#syntax)
+* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#2d-plots)
 * [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
@@ -21,7 +21,7 @@ This software interface was largely developed by [Uwe Schneider ](https://www.fn
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Description
 
@@ -29,7 +29,7 @@ Gnuplotxyz.gms allows users to plot data from GAMS runs in GNUPLOT.
 
 Gnuplotxyz.gms is user friendly as only one single line is needed to produce a plot. Nevertheless, many of the default options can be changed by using [optional statements](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options) as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Download and Installation  
 
@@ -39,7 +39,7 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 
 2) Copy the file [gnuplotxyz.gms](https://github.com/uwe-schneider/gnuplotxyz/blob/master/gnuplotxyz.gms) to the .\inclib subdirectory of your GAMS system directory.
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Syntax  
 ## 2D plots
@@ -153,7 +153,7 @@ After loop:
 `[$setglobal gp_loop4  no]`
 
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 ## 3D Syntax  
 ### 3D - No loop
@@ -191,7 +191,7 @@ After loop:
 `[$setglobal gp_loop4  no]`
 
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Examples
 
@@ -217,7 +217,7 @@ TextLabels
 
 new Function plots
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
  
 # Options
 
@@ -289,7 +289,8 @@ gp_resetstyle
 
 gp_resetaxis
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+
 
 # Modification
 
@@ -308,7 +309,8 @@ Step3: Modify "gnuplot.inp" and/or "gnuplot.dat" and test by running "test.gms"
 
 Step4: If you found out how "gnuplot.inp" and/or "gnuplot.dat" should be changed, modify statements in "gnuplotxyz.gms" to produce the desired content in  "gnuplot.inp" and/or "gnuplot.dat"
 
-([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plot-syntax)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+
 
 
 
