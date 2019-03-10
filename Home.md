@@ -35,7 +35,7 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 
 1) Download and install the latest version of gnuplot for windows from [http://www.gnuplot.info/download.html](http://www.gnuplot.info/download.html). When installing make sure that the option "Add application directory to your PATH environment variable" is selected. (see below)
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/instructions/pathvariable.png)
+![](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/pathvariable.png)
 
 2) Copy the file [gnuplotxyz.gms](https://github.com/uwe-schneider/gnuplotxyz/blob/master/gnuplotxyz.gms) to the .\inclib subdirectory of your GAMS system directory.
 
