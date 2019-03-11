@@ -5,40 +5,73 @@
 `;`
 
 `Table example(scenario,obsrvation,item)`
+
                 `price   quantity`
 
   `first. 1       3.00    -3.00`
+
   `first. 2       2.00    -2.00`
+
   `first. 3       1.00    -1.00`
+
   `first. 4       0.00     0.00`
+
   `first. 5       1.00     1.00`
+
   `first. 6       2.00     2.00`
+
   `first. 7       3.00     3.00`
+
   `first. 8       4.00     4.00`
+
   `first. 9       5.00     5.00`
+
   `first.10       6.00     6.00`
+
   `first.11       7.00     7.00`
+
   `first.12       8.00     8.00`
+
  `second. 1      -3.00    -2.40`
+
  `second. 2      -2.20    -1.58`
+
  `second. 3      -1.40    -0.90`
+
  `second. 4      -0.60    -0.34`
+
  `second. 5       0.20     0.10`
+
  `second. 6       1.00     0.40`
+
  `second. 7       1.80     0.58`
+
  `second. 8       2.60     0.62`
+
  `second. 9       3.40     0.54`
+
  `second.10       4.20     0.34`
+
  `second.11       5.00     0.00`
+
  `second.12       5.80    -0.46`
+
   `third. 1      -1.00     8.00`
+
   `third. 2       0.00     7.00`
+
   `third. 3       1.00     6.00`
+
   `third. 4       2.00     5.30`
+
   `third. 5       3.00     4.80`
+
   `third. 6       4.00     4.40`
+
   `third. 7       5.00     4.10`
+
   `third. 8       6.00     3.90`
+
 `;`
 
 
