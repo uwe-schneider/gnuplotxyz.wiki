@@ -79,12 +79,12 @@
 `;`
 
 
-## * Figures 1-3: treatment of (0,0) data
+* Figures 1-3: treatment of (0,0) data
 $setglobal gp_title    'Figure 1: All defaults - no ending (0,0)'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_1.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_1.svg
 
 
 
@@ -93,7 +93,7 @@ $setglobal gp_supzero  'yes'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_2.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_2.svg
 
 
 
@@ -104,7 +104,7 @@ $libinclude gnuplotxyz example quantity price
 $setglobal gp_zeroend  'no'
 execute "sleep 1";
 
-example_3.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_3.svg
 
 
 
@@ -116,7 +116,7 @@ $libinclude gnuplotxyz example quantity price
 $setglobal gp_zeroax   'no'
 execute "sleep 1";
 
-example_4.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_4.svg
 
 
 
@@ -126,7 +126,7 @@ $setglobal gp_ygrid    'no'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_5.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_5.svg
 
 
 
@@ -138,7 +138,7 @@ $setglobal gp_grid     'no'
 $setglobal gp_ygrid    'no'
 execute "sleep 1";
 
-example_6.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_6.svg
 
 
 
@@ -151,7 +151,7 @@ $setglobal gp_xrange   'no'
 $setglobal gp_yrange   'no'
 execute "sleep 1";
 
-example_7.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_7.svg
 
 
 
@@ -161,7 +161,7 @@ $setglobal gp_key      'bottom right'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_8.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_8.svg
 
 
 
@@ -170,7 +170,7 @@ $setglobal gp_key      'outside'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_9.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_9.svg
 
 
 
@@ -179,7 +179,7 @@ $setglobal gp_key      'at 4,0.5'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_10.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_10.svg
 
 
 
@@ -191,7 +191,7 @@ $setglobal gp_color    'monochrome'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_11.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_11.svg
 
 
 
@@ -203,7 +203,7 @@ $libinclude gnuplotxyz example quantity price
 $setglobal gp_style no
 execute "sleep 1";
 
-example_12.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_12.svg
 
 
 
@@ -216,7 +216,7 @@ $setglobal gp_font     'no'
 $setglobal gp_fntsize  'no'
 execute "sleep 1";
 
-example_13.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_13.svg
 
 
 
@@ -228,7 +228,7 @@ $setglobal gp_font     'no'
 $setglobal gp_fntsize  'no'
 execute "sleep 1";
 
-example_14.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_14.svg
 
 
 
@@ -239,7 +239,7 @@ $setglobal gp_title    'Figure 15: Monochrome with X1 and Y1 border'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_15.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_15.svg
 
 
 
@@ -249,7 +249,7 @@ $setglobal gp_title    'Figure 16: X1 and X2 border'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_16.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_16.svg
 
 
 
@@ -262,7 +262,7 @@ $libinclude gnuplotxyz example quantity price
 $setglobal gp_boxwid   'no'
 execute "sleep 1";
 
-example_17.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_17.svg
 
 
 
@@ -272,7 +272,7 @@ $setglobal gp_style    'steps'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_18.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_18.svg
 
 
 
@@ -286,7 +286,7 @@ $setglobal gp_y2scale  '3'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_19.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_19.svg
 
 
 
@@ -300,7 +300,7 @@ $setglobal gp_l2axes   'x1y1'
 $setglobal gp_l3axes   'x1y1'
 execute "sleep 1";
 
-example_20.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_20.svg
 
 
 
@@ -313,7 +313,7 @@ $setglobal gp_y2axis   'no'
 $setglobal gp_l2axes   'x1y1'
 execute "sleep 1";
 
-example_21.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_21.svg
 
 
 
@@ -324,7 +324,7 @@ $libinclude gnuplotxyz example quantity price
 $setglobal gp_lwidth   'no'
 execute "sleep 1";
 
-example_22.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_22.svg
 
 
 
@@ -337,7 +337,7 @@ $setglobal gp_l1style  'no'
 $setglobal gp_l3style  'no'
 execute "sleep 1";
 
-example_23.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_23.svg
 
 
 
@@ -350,7 +350,7 @@ $setglobal gp_xinc     'no'
 $setglobal gp_yinc     'no'
 execute "sleep 1";
 
-example_24.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_24.svg
 
 
 
@@ -360,7 +360,7 @@ $setglobal gp_style    'filledcurves'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_25.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_25.svg
 
 
 
@@ -371,6 +371,6 @@ $libinclude gnuplotxyz example quantity price
 $setglobal gp_l1style  'no'
 execute "sleep 1";
 
-example_26.svg
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_26.svg
 
 
