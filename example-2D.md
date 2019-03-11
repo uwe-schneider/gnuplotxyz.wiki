@@ -1,7 +1,11 @@
 `Sets`
+
 `scenario     Scenarios     /First,Second,Third,Fourth/`
+
 `obsrvation   Observations  /1*12/`
+
 `item         Items         /price,quantity/`
+
 `;`
 
 `Table example(scenario,obsrvation,item)`
