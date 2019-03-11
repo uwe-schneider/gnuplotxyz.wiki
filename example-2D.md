@@ -47,7 +47,7 @@ $setglobal gp_title    'Figure 1: All defaults - no ending (0,0)'
 $libinclude gnuplotxyz example quantity price
 execute "sleep 1";
 
-example_1.svg
+(https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_2D/example_1.svg)
 
 
 
