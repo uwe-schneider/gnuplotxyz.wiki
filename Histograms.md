@@ -34,12 +34,6 @@
 
 `;`
 
-## * Power Point
-## *$setglobal gp_ppt yes
-## *$setglobal gp_ppt_fontsize 32
-## * Terminal
-`$setglobal gp_term   svg`
-
 ## * Figure 1: Default histogram
 `$setglobal gp_title   "Figure 1: Default histogram"`
 
@@ -93,7 +87,7 @@
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_2.svg)
 
 ## * Figure 3: Columnstacked histogram
-`$setglobal gp_title   "Figure 3Columnstacked histogram"`
+`$setglobal gp_title   "Figure 3: Columnstacked histogram"`
 
 `$setglobal gp_yrange  "0:22"`
 
@@ -106,7 +100,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_3Columnstacked.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_3.svg)
 
 ## * Figure 4: Default histogram with solid fill and custom line colors
 `$setglobal gp_style   histogram`
