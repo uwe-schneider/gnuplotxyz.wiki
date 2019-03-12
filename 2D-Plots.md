@@ -401,9 +401,9 @@
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_21.svg)
 
 ## * Figures 22: Different line width for graphs
-`$setglobal gp_title    'Figure 22: Lines five times thicker than normal'`
+`$setglobal gp_title    'Figure 22: Lines two times thicker than normal'`
 
-`$setglobal gp_lwidth   '5'`
+`$setglobal gp_lwidth   '2'`
 
 `$libinclude gnuplotxyz example quantity price`
 
