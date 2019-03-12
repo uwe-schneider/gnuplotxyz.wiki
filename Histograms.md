@@ -137,7 +137,7 @@
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_4.svg)
 
 ## * Figure 5: Histogram with formatted x-axis labels
-`$setglobal gp_title   "Histogram with formatted x-axis labels"`
+`$setglobal gp_title   "Figure 5: Histogram with formatted x-axis labels"`
 
 `$setglobal gp_fontsize 20`
 
@@ -152,5 +152,5 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_with.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_5.svg)
 
