@@ -78,7 +78,6 @@
 
 `;`
 
-
 ## * General settings
 `$setglobal gp_graphorigin -8 -8`
 
@@ -98,7 +97,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_1.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_1.svg)
 
 `$setglobal gp_title    'Figure 2: All (0,0) suppressed'`
 
@@ -109,7 +108,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_2.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_2.svg)
 
 `$setglobal gp_title    'Figure 3: All (0,0) displayed'`
 
@@ -124,7 +123,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_3.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_3.svg)
 
 ## * Figures 4-6: grid display
 `$setglobal gp_title    'Figure 4: No global grid, lines at x,y =0'`
@@ -140,7 +139,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_4.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_4.svg)
 
 `$setglobal gp_title    'Figure 5: X-grid only'`
 
@@ -153,7 +152,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_5.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_5.svg)
 
 `$setglobal gp_title    'Figure 6: Y-grid only'`
 
@@ -170,7 +169,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_6.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_6.svg)
 
 ## * Figure 7: ranges for axes
 `$setglobal gp_title    'Figure 7: User specified x,y-axis range'`
@@ -188,7 +187,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_7.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_7.svg)
 
 ## * Figures 8-10: Key location
 `$setglobal gp_title    'Figure 8: Key location at bottom right'`
@@ -200,7 +199,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_8.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_8.svg)
 
 `$setglobal gp_title    'Figure 9: Key outside'`
 
@@ -211,7 +210,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_9.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_9.svg)
 
 `$setglobal gp_title    'Figure 10: Key at x=4,y=0.5'`
 
@@ -222,7 +221,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_10.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_10.svg)
 
 ## * Figures 11-12: linestyle, color
 `$setglobal gp_title    'Figure 11: Monochrome, no key, linespoints'`
@@ -238,7 +237,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_11.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_11.svg)
 
 `$setglobal gp_title    'Figure 12: Points'`
 
@@ -255,7 +254,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_12.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_12.svg)
 
 ## * Figures 13-14: font type and font size
 `$setglobal gp_title    'Figure 13: Arial Bold Italic Size 14'`
@@ -269,7 +268,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_13.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_13.svg)
 
 `$setglobal gp_font     'Times New Roman'`
 
@@ -282,7 +281,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_14.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_14.svg)
 
 ## * Figures 15-16: border dimensions
 `$setglobal gp_color    'monochrome'`
@@ -296,7 +295,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_15.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_15.svg)
 
 `$setglobal gp_color    'color'`
 
@@ -309,7 +308,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_16.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_16.svg)
 
 ## * Figure 17: Boxes and Boxwidth
 `$setglobal gp_borddim  'all'`
@@ -327,7 +326,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_17.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_17.svg)
 
 ## * Figure 18: Steps
 `$setglobal gp_title    'Figure 18: Steps'`
@@ -339,7 +338,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_18.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_18.svg)
 
 ## * Figure 19-21: Use of second X,Y axis
 `$setglobal gp_title    'Figure 19: X2 and Y2 axis autoscaled by 10 and 3, respectively'`
@@ -359,7 +358,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_19.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_19.svg)
 
 `$setglobal gp_title    'Figure 20: lines 1, 2, and 3 assigned to X1Y1, X1Y2, and X2Y2 respectively'`
 
@@ -380,7 +379,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_20.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_20.svg)
 
 `$setglobal gp_title    'Figure 21: 2nd Y-axis assigned a range from -2 to 6 and to Line1'`
 
@@ -399,7 +398,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_21.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_21.svg)
 
 ## * Figures 22: Different line width for graphs
 `$setglobal gp_title    'Figure 22: Lines five times thicker than normal'`
@@ -413,7 +412,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_22.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_22.svg)
 
 ## * Figure 23: Different line styles within a graph (works for lines 1 to 16)
 `$setglobal gp_title    'Figure 23: Use different line styles for lines 1 and 3'`
@@ -431,7 +430,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_23.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_23.svg)
 
 ## * Figure 24: Adjusting tic increments
 `$setglobal gp_title    'Figure 24: Change tic increments'`
@@ -449,7 +448,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_24.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_24.svg)
 
 ## * Figures 25-26: Filled Curves
 `$setglobal gp_title    'Figure 25: Filled curves'`
@@ -461,7 +460,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_25.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_25.svg)
 
 `$setglobal gp_title    'Figure 26: Filled curves on individual data series'`
 
@@ -476,5 +475,5 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example/example_2D/example_26.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2D/example_26.svg)
 
