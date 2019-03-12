@@ -195,7 +195,7 @@ After loop:
 
 # Examples
 
-[2D plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/example-2D)
+[2D plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/2D-Plots)
 
 [2 dimensional Histograms](https://github.com/uwe-schneider/gnuplotxyz/wiki/Histograms)
 
