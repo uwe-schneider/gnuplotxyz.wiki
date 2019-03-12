@@ -78,12 +78,6 @@
 
 `;`
 
-## * Power Point
-## *$setglobal gp_ppt yes
-## *$setglobal gp_ppt_fontsize 24
-## * Terminal
-`$setglobal gp_term   svg`
-
 ## * Figures 1-3: treatment of (0,0) data
 `$setglobal gp_title    'Figure 1: All defaults - no ending (0,0)'`
 
