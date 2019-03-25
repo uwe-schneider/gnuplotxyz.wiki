@@ -222,6 +222,12 @@ new Function plots
 # Options
 
 Through use of global variables, the format of the plot can be changed. If it doesn't work at all or not as you intended, you can examine gnuplotxyz.gms to find out how it is used and to fix the problem.
+
+## Syntax
+
+`$setglobal _option value_`   
+
+
 Non-windows terminals
 
 `gp_term wxt`   
