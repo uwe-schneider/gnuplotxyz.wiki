@@ -223,85 +223,88 @@ new Function plots
 
 Through use of global variables, the format of the plot can be changed. If it doesn't work at all or not as you intended, you can examine gnuplotxyz.gms to find out how it is used and to fix the problem.
 
-## Syntax
+## Syntax for options
 
 `$setglobal <option> <value>`   
 
-## terminal
+## terminal types
 
 `$setglobal gp_term wxt`   
 
-other terminal types include emf, gif, .. some options may not work properly with non-windows terminals
+other terminal values for `gp_term` include `emf`, `gif`, `svg`, ... some options may not work properly with non-windows terminals
 
-## User Supplied Options
-
-(these form entire lines before the plot statement in the gnuplot.inp file)
-
-`$setglobal gp_option_1 ....`   
-
-`$setglobal gp_option_4 ....`   
-
-## Key
+## Key options
 
 `gp_key`, `gp_keytitle`, `gp_keybox`, `gp_keyopt`
 
-## Style
+## Style options
 
 `gp_color`, `gp_title`, `gp_size`
 
 `gp_style`, `gp_fill`, `gp_rectangle`, `gp_hist`
 
-gp_lwidth, gp_pointsz
+`gp_linewidth, `gp_pointsize` 
 
-gp_grid, gp_xgrid, gp_ygrid
+`gp_grid`, `gp_xgrid`, `gp_ygrid`
 
-gp_zeroax, gp_xzeroax, gp_yzeroax
+`gp_zeroax`, `gp_xzeroax`, `gp_yzeroax`
 
-gp_border, gp_borddim
+`gp_border`, `gp_borddim`
 
-gp_bmargin, gp_tmargin, gp_rmargin, gp_lmargin (for manually specifying margins)
+`gp_bmargin`, `gp_tmargin`, `gp_rmargin`, `gp_lmargin` (for manually specifying margins)
 
-gp_l1style .. gp_l16style
+`gp_l1style` ... `gp_l16style`
 
-gp_l1axes .. gp_l16axes
+`gp_l1axes` ... `gp_l16axes`
 
-gp_lw_1, ... gp_lw_16 (for specifying the width of individual lines)
+`gp_lw_1`, ... `gp_lw_16` (for specifying the width of individual lines)
 
-gp_lc_1 .. gp_lc_16 ([see available color names](https://htmlpreview.github.io/?https://raw.githubusercontent.com/uwe-schneider/gamstool-screenshots/master/colorchoices.htm))
+`gp_lc_1` ... `gp_lc_16` (right-click use link in new tab for: [see available color names](https://htmlpreview.github.io/?https://raw.githubusercontent.com/uwe-schneider/gamstool-screenshots/master/colorchoices.htm))
 
-gp_fixcolor_set  (for keeping the same color over a set)
+`gp_fixcolor_set`  (for keeping the same color over a set)
 
 ## Axis
 
-gp_x2axis, gp_y2axis
+`gp_x2axis`, `gp_y2axis`
 
-gp_label, gp_xlabel, gp_ylabel, gp_zlabel, gp_x2label, gp_y2label
+`gp_label`, `gp_xlabel`, `gp_ylabel`, `gp_zlabel`, `gp_x2label`, `gp_y2label`
 
-gp_ymin (useful when using a 2nd y-axis through y2scale)
+`gp_ymin` (useful when using a 2nd y-axis through `y2scale`)
 
-gp_y2scale
+`gp_y2scale`
 
-gp_xrange, gp_yrange, gp_x2range, gp_y2range,
+`gp_xrange`, `gp_yrange`, `gp_x2range`, `gp_y2range`,
 
-gp_tics, gp_xtics, gp_ytics, gp_xinc, gp_yinc
+`gp_tics`, `gp_xtics`, `gp_ytics`, `gp_xinc`, `gp_yinc`
 
-gp_logscale
+`gp_logscale`
 
 ## Data
 
-gp_supzero
+`gp_supzero`
 
-gp_zeroend
+`gp_zeroend`
 
 ## Text Labels
 
-gp_label_1   ...  gp_label_9
+`gp_label_1`  ...  `gp_label_9`
 
 ## Resetting
 
-gp_resetstyle
+`gp_resetstyle`
 
-gp_resetaxis
+`gp_resetaxis`
+
+## User Supplied Options
+
+(these form entire lines before the plot statement in the gnuplot.inp file)
+
+`$setglobal gp_option_1 <value>`   
+
+...
+
+`$setglobal gp_option_4 <value>`   
+
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
