@@ -257,7 +257,7 @@ gp_l1axes .. gp_l16axes
 
 gp_lw_1, ... gp_lw_16 (for specifying the width of individual lines)
 
-gp_lc_1 .. gp_lc_16 (see available color names )
+gp_lc_1 .. gp_lc_16 ([see available color names](https://htmlpreview.github.io/?https://raw.githubusercontent.com/uwe-schneider/gamstool-screenshots/master/colorchoices.htm))
 
 gp_fixcolor_set  (for keeping the same color over a set)
 Axis
