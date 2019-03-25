@@ -225,27 +225,31 @@ Through use of global variables, the format of the plot can be changed. If it do
 
 ## Syntax
 
-`$setglobal _option value_`   
+`$setglobal <option> <value>`   
 
+## terminal
 
-Non-windows terminals
+`$setglobal gp_term wxt`   
 
-`gp_term wxt`   
+other terminal types include emf, gif, .. some options may not work properly with non-windows terminals
 
-other terminal types include emf, gif, .. some options will not work properly with non-windows terminals
-User Supplied Options
+## User Supplied Options
 
-(these form entire lines befoe the plot statement in the gnuplot.inp file)
+(these form entire lines before the plot statement in the gnuplot.inp file)
 
-gp_option_1, ..., gp_option_4
-Key
+`$setglobal gp_option_1 ....`   
 
-gp_key, gp_keytitle, gp_keybox, gp_keyopt
-Style
+`$setglobal gp_option_4 ....`   
 
-gp_color, gp_title, gp_size
+## Key
 
-gp_style, gp_fill, gp_rectangle, gp_hist
+`gp_key`, `gp_keytitle`, `gp_keybox`, `gp_keyopt`
+
+## Style
+
+`gp_color`, `gp_title`, `gp_size`
+
+`gp_style`, `gp_fill`, `gp_rectangle`, `gp_hist`
 
 gp_lwidth, gp_pointsz
 
@@ -266,7 +270,8 @@ gp_lw_1, ... gp_lw_16 (for specifying the width of individual lines)
 gp_lc_1 .. gp_lc_16 ([see available color names](https://htmlpreview.github.io/?https://raw.githubusercontent.com/uwe-schneider/gamstool-screenshots/master/colorchoices.htm))
 
 gp_fixcolor_set  (for keeping the same color over a set)
-Axis
+
+## Axis
 
 gp_x2axis, gp_y2axis
 
@@ -281,15 +286,18 @@ gp_xrange, gp_yrange, gp_x2range, gp_y2range,
 gp_tics, gp_xtics, gp_ytics, gp_xinc, gp_yinc
 
 gp_logscale
-Data
+
+## Data
 
 gp_supzero
 
 gp_zeroend
-Text Labels
+
+## Text Labels
 
 gp_label_1   ...  gp_label_9
-Resetting
+
+## Resetting
 
 gp_resetstyle
 
