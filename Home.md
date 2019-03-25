@@ -37,7 +37,7 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 
 ![](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/pathvariable.png)
 
-2) Copy the file [gnuplotxyz.gms](https://github.com/uwe-schneider/gnuplotxyz/blob/master/gnuplotxyz.gms) to the .\inclib subdirectory of your GAMS system directory.
+2) Copy the file [gnuplotxyz.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/gnuplotxyz.gms) to the .\inclib subdirectory of your GAMS system directory.
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
