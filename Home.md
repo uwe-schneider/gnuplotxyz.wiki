@@ -8,7 +8,7 @@ Uwe A. Schneider
 
 * Credits
 * [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/#description)
-* [Download](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
+* [Download and Installation](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
 * [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#2d-plots)
 * [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
