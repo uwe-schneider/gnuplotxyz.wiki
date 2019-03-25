@@ -317,10 +317,13 @@ Step1: Open and examine the files "gnuplot.inp" and "gnuplot.dat" and determine 
 
 Step2: Create a new file, i.e. "test.gms", in the same directory where "gnuplot.inp" and "gnuplot.dat" are put. The file should have the following content:
 
-execute 'if exist gnuplot.ini del gnuplot.ini >nul';
-execute 'copy gnuplot.inp gnuplot.ini >nul';
-$if     "%system.filesys%" == "MS95"   execute '"%gams.sysdir%inclib\callgplt.bat" x %gams.sysdir%';
-$if     "%system.filesys%" == "MSNT"   execute '"%gams.sysdir%inclib\callgplt.bat" x';
+`execute 'if exist gnuplot.ini del gnuplot.ini >nul';`
+
+`execute 'copy gnuplot.inp gnuplot.ini >nul';`
+
+`$if     "%system.filesys%" == "MS95"   execute '"%gams.sysdir%inclib\callgplt.bat" x %gams.sysdir%';`
+
+`$if     "%system.filesys%" == "MSNT"   execute '"%gams.sysdir%inclib\callgplt.bat" x';`
 
 Step3: Modify "gnuplot.inp" and/or "gnuplot.dat" and test by running "test.gms"
 
