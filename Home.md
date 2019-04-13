@@ -205,7 +205,7 @@ assign some elements of 2D Histograms to second y (y2) axis
 
 2D Mixed Styles
 
-2D Fix Line Color
+[Fix Colors](https://github.com/uwe-schneider/gnuplotxyz/wiki/Fixed-Colors)
 
 2D Fill Space between lines
 
