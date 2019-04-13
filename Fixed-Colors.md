@@ -43,17 +43,23 @@
 
 `$libinclude gnuplotxyz example quantity price`
 
+![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_1.svg)
+
 `example("Combine",obsrvation,item)  = 0;`
 
 `$setglobal gp_title "COMBINE is inactive, color fixing is switched on"`
 
 `$libinclude gnuplotxyz example quantity price`
 
+![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_2.svg)
+
 `$setglobal gp_fixcolor_set no`
 
 `$setglobal gp_title "COMBINE is inactive, color fixing is switched off again"`
 
 `$libinclude gnuplotxyz example quantity price`
+
+![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_3.svg)
 
 ## * Histograms with fixed colors
 `$setglobal gp_lwidth 3`
@@ -76,11 +82,15 @@
 
 `$libinclude gnuplotxyz example_hist`
 
+![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_4.svg)
+
 `example_hist("Combine",item)  = 0;`
 
 `$setglobal gp_title "COMBINE is inactive, color fixing is switched on"`
 
 `$libinclude gnuplotxyz example_hist`
+
+![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_5.svg)
 
 `$setglobal gp_fixcolor_set no`
 
@@ -88,3 +98,4 @@
 
 `$libinclude gnuplotxyz example_hist`
 
+![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_6.svg)
