@@ -215,7 +215,7 @@ assign some elements of 2D Histograms to second y (y2) axis
 
 TextLabels
 
-new Function plots
+[Function plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Function-plots)
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
  
