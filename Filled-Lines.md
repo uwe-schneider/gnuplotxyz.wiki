@@ -18,9 +18,6 @@
 
 `example("Biomass",Observation,"energy") = Uniform(1,100) + ord(Observation);`
 
-## *$setglobal gp_ppt yes
-## *$setglobal gp_term wxt
-## *$setglobal gp_term svg
 ## * Normal Plot
 `$setglobal gp_lc_1 dimgray`
 
