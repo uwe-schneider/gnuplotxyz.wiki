@@ -45,6 +45,8 @@
 
 ![](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors/example_1.svg)
 
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_fixedcolors/example_1.svg)
+
 `example("Combine",obsrvation,item)  = 0;`
 
 `$setglobal gp_title "COMBINE is inactive, color fixing is switched on"`
