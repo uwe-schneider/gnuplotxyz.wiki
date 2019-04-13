@@ -156,5 +156,4 @@
 
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_6.svg)
 
