@@ -60,7 +60,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_1.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_1.svg)
 
 ## * Figure 2: Rowstacked histogram
 `$setglobal gp_xrange  "no"`
@@ -84,7 +84,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_2.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_2.svg)
 
 ## * Figure 3: Columnstacked histogram
 `$setglobal gp_title   "Figure 3: Columnstacked histogram"`
@@ -100,7 +100,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_3.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_3.svg)
 
 ## * Figure 4: Default histogram with solid fill and custom line colors
 `$setglobal gp_style   histogram`
@@ -134,7 +134,7 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_4.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_4.svg)
 
 ## * Figure 5: Histogram with formatted x-axis labels
 `$setglobal gp_title   "Figure 5: Histogram with formatted x-axis labels"`
@@ -152,5 +152,9 @@
 `execute "sleep 1";`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/example_histograms/histfigure_5.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_5.svg)
+
+
+
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_histograms/histfigure_6.svg)
 
