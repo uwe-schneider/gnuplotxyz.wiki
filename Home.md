@@ -199,19 +199,17 @@ After loop:
 
 [2 dimensional Histograms](https://github.com/uwe-schneider/gnuplotxyz/wiki/Histograms)
 
-3 dimensional 2D Histograms
+[New Histogram Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/New-Histogram-Plots)
 
-assign some elements of 2D Histograms to second y (y2) axis
-
-2D Mixed Styles
+[2D Mixed Styles](https://github.com/uwe-schneider/gnuplotxyz/wiki/Mixed-Styles)
 
 [Fix Colors](https://github.com/uwe-schneider/gnuplotxyz/wiki/Fixed-Colors)
 
-2D Fill Space between lines
+[2D Fill Space between lines](https://github.com/uwe-schneider/gnuplotxyz/wiki/Filled-Lines)
 
 2D Loop (may not be suitable for all ages ;)
 
-3D
+[3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/3D-Plots)
 
 TextLabels
 
