@@ -112,8 +112,6 @@
  
 ` = PEST_DATA1(CROPS,YEAR,PESTICIDE);`
  
-## * Note custom colors for columnstacked newhistograms don't work with ppt
-## *$setglobal gp_ppt yes
 `$setglobal gp_ppt_fontname      "Times New Roman"`
  
 `$setglobal gp_ppt_fontsize      16`
@@ -141,8 +139,12 @@
  
 `$setglobal gp_hist cluster`
  
+`$ontext`
+ 
 ## * The following option moves all but the first labels (here: Herbicides Insecticides)
 ## * of histogram sections by the specified number of spaces to the right (default = 0)
+`$offtext`
+ 
 `$setglobal gp_movenewhistogramlabels 22`
  
 `$setglobal gp_title "Figure 2: New Histogram - cluster with formatting"`
@@ -240,8 +242,12 @@
  
 `$setglobal gp_title "Figure 11: costum colors, columnstacked"`
  
+`$ontext`
+ 
 ## * width - 17 decreases the white space in the key box
 ## * to make sure that the key is relatively right
+`$offtext`
+ 
 `$setglobal gp_key "right top inside width -17"`
  
 `$setglobal gp_lc_1 deeppink`
