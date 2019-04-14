@@ -74,7 +74,7 @@
 `$libinclude gnuplotxyz InterlockingTori x y z`
  
  
-![InterlockingTori_](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/3Dplots/InterlockingTori_.svg)
+![InterlockingTori_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/3Dplots/InterlockingTori_1.svg)
  
 `$setglobal gp_xlabel "no"`
  
@@ -100,8 +100,6 @@
 ` = 0.1*(sin(vval(v))+wval(w)/1.7-10);`
  
 ## * Helix Plotting
-## *$setglobal gp_style "points"
-## *$setglobal gp_style "boxes"
 `$setglobal gp_style "lines"`
  
 `$setglobal gp_title "Plot of Helix"`
@@ -109,5 +107,5 @@
 `$libinclude gnuplotxyz HelixPlot x y z`
  
  
-![HelixPlot_of](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/3Dplots/HelixPlot_of.svg)
+![HelixPlot_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/3Dplots/HelixPlot_2.svg)
  
