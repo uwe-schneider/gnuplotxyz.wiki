@@ -141,8 +141,10 @@
  
 `$ontext`
  
-## * The following option moves all but the first labels (here: Herbicides Insecticides)
-## * of histogram sections by the specified number of spaces to the right (default = 0)
+`The following option moves all but the first labels (here: Herbicides Insecticides)`
+ 
+`of histogram sections by the specified number of spaces to the right (default = 0)`
+ 
 `$offtext`
  
 `$setglobal gp_movenewhistogramlabels 22`
@@ -244,8 +246,10 @@
  
 `$ontext`
  
-## * width - 17 decreases the white space in the key box
-## * to make sure that the key is relatively right
+`width - 17 decreases the white space in the key box`
+ 
+`to make sure that the key is relatively right`
+ 
 `$offtext`
  
 `$setglobal gp_key "right top inside width -17"`
