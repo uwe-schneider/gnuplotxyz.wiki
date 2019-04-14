@@ -211,7 +211,7 @@ After loop:
 
 [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/3D-Plots)
 
-TextLabels
+[Text Labels](https://github.com/uwe-schneider/gnuplotxyz/wiki/Text-Labels)
 
 [Function plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Function-plots)
 
