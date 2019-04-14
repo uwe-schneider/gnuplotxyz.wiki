@@ -41,7 +41,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_1.svg)
+![function_plot_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_1.svg)
  
 `$setglobal gp_title "Figure 2: Simple functions from http://gnuplot.sourceforge.net/demo_4.6/simple.html"`
  
@@ -50,7 +50,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_2.svg)
+![function_plot_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_2.svg)
  
 `$setglobal gp_title "Figure 3: Simple functions from http://gnuplot.sourceforge.net/demo_4.6/simple.html"`
  
@@ -59,7 +59,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_3](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_3.svg)
+![function_plot_3](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_3.svg)
  
 `$setglobal gp_title "Figure 4: Simple functions from http://gnuplot.sourceforge.net/demo_4.6/simple.html"`
  
@@ -68,7 +68,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_4](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_4.svg)
+![function_plot_4](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_4.svg)
  
 `$setglobal gp_title "Figure 5: Simple functions from http://gnuplot.sourceforge.net/demo_4.6/simple.html"`
  
@@ -79,7 +79,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_5](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_5.svg)
+![function_plot_5](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_5.svg)
  
 `$setglobal gp_title "Figure 6: Simple functions from http://gnuplot.sourceforge.net/demo_4.6/simple.html"`
  
@@ -92,7 +92,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_6](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_6.svg)
+![function_plot_6](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_6.svg)
  
 `$setglobal gp_samples no`
  
@@ -119,7 +119,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_7](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_7.svg)
+![function_plot_7](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_7.svg)
  
 `$setglobal gp_functionplot_2   no`
  
@@ -146,7 +146,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_8](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_8.svg)
+![function_plot_8](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_8.svg)
  
 `$setglobal gp_grid no`
  
@@ -163,7 +163,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_9](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_9.svg)
+![function_plot_9](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_9.svg)
  
 `$setglobal gp_parametric no`
  
@@ -174,7 +174,7 @@
 `$libinclude gnuplotxyz function`
  
  
-![function_10](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_10.svg)
+![function_plot_10](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_10.svg)
  
 `$setglobal gp_title "Figure 11: Combined data and parametric function plot"`
  
@@ -191,7 +191,7 @@
 `$libinclude gnuplotxyz a x y`
  
  
-![a_11](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/a_11.svg)
+![function_plot_11](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_11.svg)
  
 `$setglobal gp_trange no`
  
@@ -206,5 +206,5 @@
 `$libinclude gnuplotxyz a x y`
  
  
-![a_12](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/a_12.svg)
+![function_plot_12](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/functionplots/function_plot_12.svg)
  
