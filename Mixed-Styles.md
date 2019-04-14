@@ -1,4 +1,3 @@
-## * Size 1032 746
 `SET`
  
 `Line`
@@ -161,15 +160,26 @@
  
 `;`
  
-## * With style "circles", the third argument determines the size of the circles
+`$ontext`
+ 
+`With style "circles", the third argument determines the size of the circles`
+ 
+`$offtext`
+ 
 `Graph1("Line8",Observation,"x") = ord(Observation);`
  
 `Graph1("Line8",Observation,"val2") = uniform(150,160);`
  
 `Graph1("Line8",Observation,"val3") = uniform(.1,.5);`
  
-## * If with style circles nonzero five arguments exist (x,val2,val3,val4,val5)
-## * the fourth and fifth argument determine beginning and ending degree of incomplete circles
+`$ontext`
+ 
+`If with style circles nonzero five arguments exist (x,val2,val3,val4,val5)`
+ 
+`the fourth and fifth argument determine beginning and ending degree of incomplete circles`
+ 
+`$offtext`
+ 
 `Graph1("Line9",Observation,"x") = ord(Observation);`
  
 `Graph1("Line9",Observation,"val2") = uniform(170,200);`
@@ -199,45 +209,37 @@
  
 `$setglobal gp_xrange "-2:11"`
  
-## * Line 1 options
+## * Specific line options
 `$setglobal gp_l1style boxes`
  
 `$setglobal gp_lc_1 darkgreen`
  
-## * Line 2 options
 `$setglobal gp_lc_2 teal`
  
 `$setglobal gp_lw_2 4`
  
 `$setglobal gp_l2style points`
  
-## * Line 3 options
 `$setglobal gp_l3style xyerrorbars`
  
-## * Line 4 options
 `$setglobal gp_lc_4 yellow`
  
 `$setglobal gp_lw_4 4`
  
-## * Line 5 options
 `$setglobal gp_l5style xyerrorlines`
  
-## * Line 6 options
 `$setglobal gp_l6style steps`
  
-## * Line 7 options
 `$setglobal gp_lc_7 darkmagenta`
  
 `$setglobal gp_l7style candlesticks`
  
-## * Line 8 options
 `$setglobal gp_lc_8 red`
  
 `$setglobal gp_lw_8 6`
  
 `$setglobal gp_l8style circles`
  
-## * Line 9 options
 `$setglobal gp_l9style circles`
  
 `$setglobal gp_lw_9 1`
