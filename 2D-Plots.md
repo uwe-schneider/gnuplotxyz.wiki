@@ -78,11 +78,6 @@
  
 `;`
  
-## * Power Point
-## *$setglobal gp_ppt yes
-## *$setglobal gp_ppt_fontsize 24
-`$setglobal gp_term svg`
- 
 ## * General settings
 `$setglobal gp_graphorigin -8 -8`
  
