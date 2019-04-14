@@ -100,7 +100,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_1.svg)
+![plot_2D_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_1.svg)
  
 `$setglobal gp_title    'Figure 2: All (0,0) suppressed'`
  
@@ -109,7 +109,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_2.svg)
+![plot_2D_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_2.svg)
  
 `$setglobal gp_title    'Figure 3: All (0,0) displayed'`
  
@@ -120,7 +120,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_3](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_3.svg)
+![plot_2D_3](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_3.svg)
  
 `$setglobal gp_zeroend  'no'`
  
@@ -134,7 +134,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_4](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_4.svg)
+![plot_2D_4](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_4.svg)
  
 `$setglobal gp_zeroax   'no'`
  
@@ -147,7 +147,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_5](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_5.svg)
+![plot_2D_5](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_5.svg)
  
 `$setglobal gp_title    'Figure 6: Y-grid only'`
  
@@ -158,7 +158,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_6](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_6.svg)
+![plot_2D_6](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_6.svg)
  
 `$setglobal gp_grid     'no'`
  
@@ -174,7 +174,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_7](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_7.svg)
+![plot_2D_7](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_7.svg)
  
 `$setglobal gp_xrange   'no'`
  
@@ -188,7 +188,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_8](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_8.svg)
+![plot_2D_8](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_8.svg)
  
 `$setglobal gp_title    'Figure 9: Key outside'`
  
@@ -197,7 +197,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_9](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_9.svg)
+![plot_2D_9](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_9.svg)
  
 `$setglobal gp_title    'Figure 10: Key at x=4,y=0.5'`
  
@@ -206,7 +206,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_10](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_10.svg)
+![plot_2D_10](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_10.svg)
  
 ## * Figures 11-12: linestyle, color
 `$setglobal gp_title    'Figure 11: Monochrome, no key, linespoints'`
@@ -220,7 +220,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_11](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_11.svg)
+![plot_2D_11](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_11.svg)
  
 `$setglobal gp_title    'Figure 12: Points'`
  
@@ -233,7 +233,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_12](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_12.svg)
+![plot_2D_12](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_12.svg)
  
 `$setglobal gp_style no`
  
@@ -247,7 +247,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_13](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_13.svg)
+![plot_2D_13](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_13.svg)
  
 `$setglobal gp_font     'Times New Roman'`
  
@@ -258,7 +258,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_14](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_14.svg)
+![plot_2D_14](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_14.svg)
  
 ## * Figures 15-16: border dimensions
 `$setglobal gp_color    'monochrome'`
@@ -270,7 +270,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_15](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_15.svg)
+![plot_2D_15](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_15.svg)
  
 `$setglobal gp_color    'color'`
  
@@ -281,7 +281,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_16](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_16.svg)
+![plot_2D_16](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_16.svg)
  
 ## * Figure 17: Boxes and Boxwidth
 `$setglobal gp_borddim  'all'`
@@ -295,7 +295,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_17](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_17.svg)
+![plot_2D_17](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_17.svg)
  
 `$setglobal gp_boxwid   'no'`
  
@@ -307,7 +307,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_18](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_18.svg)
+![plot_2D_18](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_18.svg)
  
 ## * Figure 19-21: Use of second X,Y axis
 `$setglobal gp_title    'Figure 19: X2 and Y2 axis autoscaled by 10 and 3, respectively'`
@@ -325,7 +325,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_19](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_19.svg)
+![plot_2D_19](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_19.svg)
  
 `$setglobal gp_title    'Figure 20: lines 1, 2, and 3 assigned to X1Y1, X1Y2, and X2Y2 respectively'`
  
@@ -338,7 +338,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_20](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_20.svg)
+![plot_2D_20](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_20.svg)
  
 `$setglobal gp_l1axes   'x1y1'`
  
@@ -357,7 +357,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_21](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_21.svg)
+![plot_2D_21](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_21.svg)
  
 `$setglobal gp_y2axis   'no'`
  
@@ -371,7 +371,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_22](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_22.svg)
+![plot_2D_22](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_22.svg)
  
 `$setglobal gp_lwidth   'no'`
  
@@ -385,7 +385,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_23](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_23.svg)
+![plot_2D_23](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_23.svg)
  
 `$setglobal gp_l1style  'no'`
  
@@ -401,7 +401,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_24](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_24.svg)
+![plot_2D_24](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_24.svg)
  
 `$setglobal gp_xinc     'no'`
  
@@ -415,7 +415,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_25](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_25.svg)
+![plot_2D_25](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_25.svg)
  
 `$setglobal gp_title    'Figure 26: Filled curves on individual data series'`
  
@@ -426,7 +426,7 @@
 `$libinclude gnuplotxyz plot_2D quantity price`
  
  
-![plot_2D_26](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_2Dplots/plot_2D_26.svg)
+![plot_2D_26](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/2Dplots/plot_2D_26.svg)
  
 `$setglobal gp_l1style  'no'`
  
