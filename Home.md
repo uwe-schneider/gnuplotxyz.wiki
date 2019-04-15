@@ -195,25 +195,25 @@ After loop:
 
 # Examples
 
-[2D plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/2D-Plots)
+[2D plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/2D-Plots)   Download [example_2Dplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_2Dplots.gms)
 
-[2 dimensional Histograms](https://github.com/uwe-schneider/gnuplotxyz/wiki/Histograms)
+[2 dimensional Histograms](https://github.com/uwe-schneider/gnuplotxyz/wiki/Histograms)   Download [example_histograms.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_histograms.gms)
 
-[New Histogram Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/New-Histogram-Plots)
+[New Histogram Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/New-Histogram-Plots)   Download [example_newhistograms.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_newhistograms.gms)
 
-[2D Mixed Styles](https://github.com/uwe-schneider/gnuplotxyz/wiki/Mixed-Styles)
+[2D Mixed Styles](https://github.com/uwe-schneider/gnuplotxyz/wiki/Mixed-Styles)   Download [example_mixedstyles.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_mixedstyles.gms)
 
-[Fix Colors](https://github.com/uwe-schneider/gnuplotxyz/wiki/Fixed-Colors)
+[Fix Colors](https://github.com/uwe-schneider/gnuplotxyz/wiki/Fixed-Colors)   Download [example_fixedcolors.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_fixedcolors.gms)
 
-[2D Fill Space between lines](https://github.com/uwe-schneider/gnuplotxyz/wiki/Filled-Lines)
+[2D Fill Space between lines](https://github.com/uwe-schneider/gnuplotxyz/wiki/Filled-Lines)   Download [example_filledlines.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_filledlines.gms)
 
 2D Loop (may not be suitable for all ages ;)
 
-[3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/3D-Plots)
+[3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/3D-Plots)   Download [example_3Dplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_3Dplots.gms)
 
-[Text Labels](https://github.com/uwe-schneider/gnuplotxyz/wiki/Text-Labels)
+[Text Labels](https://github.com/uwe-schneider/gnuplotxyz/wiki/Text-Labels)   Download [example_textlabels.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_textlabels.gms)
 
-[Function plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Function-plots)
+[Function plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Function-plots)   Download [example_functionplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_functionplots.gms)
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
  
