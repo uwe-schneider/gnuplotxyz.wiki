@@ -6,7 +6,7 @@ A Windows based GAMS Interface to GNUPLOT
 
 Uwe A. Schneider
 
-* Credits
+* [Credits](https://github.com/uwe-schneider/gnuplotxyz/wiki#credits)
 * [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/#description)
 * [Download and Installation](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
 * [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#2d-plots)
