@@ -324,11 +324,11 @@ Step1: Open and examine the files "gnuplot.inp" and "gnuplot.dat" and determine 
 
 Step2: Create a new file, i.e. "test.gms", in the same directory where "gnuplot.inp" and "gnuplot.dat" are put. The file should have the following content:
 
-`execute 'if exist wgnuplot.ini del wgnuplot.ini >nul';`
+`execute 'if exist "%SysEnv.APPDATA%\wgnuplot.ini" del "%SysEnv.APPDATA%\wgnuplot.ini" >nul';`
 
 `execute 'copy gnuplot.inp gnuplot.ini >nul';`
 
-`execute 'shellexecute wgnuplot.exe -persist gnuplot.inp %gp_addtextwindow%';`
+`execute 'shellexecute wgnuplot.exe -persist gnuplot.inp';`
 
 Step3: Modify "gnuplot.inp" and/or "gnuplot.dat" and test by running "test.gms"
 
