@@ -207,6 +207,22 @@ After loop:
 
 ## Multiplots
 
+The minimum syntax is to use
+
+`[$setglobal gp_multiplot yes]`
+
+This will add all subsequent gnuplot statements ($libinclude gnuplotxyz ...) into a single multiplot. If you want to switch off multiplotting, you can deactivate it using 
+
+`[$setglobal gp_multiplot no]`
+
+Optional formatting can be done through 
+
+`[$setglobal gp_multiplotlayout <number>,<number>]`
+
+`[$setglobal gp_multiplottitle my multiplot title]`
+
+
+
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 
