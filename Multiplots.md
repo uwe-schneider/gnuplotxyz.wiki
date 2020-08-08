@@ -54,17 +54,11 @@
  
 `$libinclude gnuplotxyz FDATA`
  
- 
-![FDATA_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/FDATA_1.svg)
- 
 `$setglobal gp_key no`
  
 `$setglobal gp_fontsize "10"`
  
 `$libinclude gnuplotxyz HDATA`
- 
- 
-![HDATA_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/HDATA_2.svg)
  
 `$setglobal gp_xtics   1`
  
@@ -72,11 +66,8 @@
  
 `$libinclude gnuplotxyz IDATA`
  
- 
-![IDATA_3](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/IDATA_3.svg)
- 
 `$libinclude gnuplotxyz multiplot`
  
  
-![multiplot_4](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/multiplot_4.svg)
+[multiplots](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/multiplots.svg)
  
