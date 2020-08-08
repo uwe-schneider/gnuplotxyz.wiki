@@ -205,7 +205,9 @@ After loop:
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 
-## Multiplots (Currently being revised, working version expected by Sunday August 9, 2020)
+## Multiplots
+
+!!! Currently being revised, working version expected by Sunday August 9, 2020 !!!
 
 The minimum syntax is to use
 
