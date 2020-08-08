@@ -257,6 +257,8 @@ In addition, before every individual plot statement, one can use all other optio
 
 [Function plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Function-plots)   Download [example_functionplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_functionplots.gms)
 
+[Multi plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Multi-plots)   Download [example_multiplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_multiplots.gms)
+
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
  
