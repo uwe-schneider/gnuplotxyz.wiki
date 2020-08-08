@@ -68,6 +68,5 @@
  
 `$libinclude gnuplotxyz multiplot`
  
- 
-(https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/multiplot.svg)
+![multiplots](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/multiplot.svg)
  
