@@ -69,5 +69,5 @@
 `$libinclude gnuplotxyz multiplot`
  
  
-[multiplots](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/multiplots.svg)
+(https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/multiplots/multiplot.svg)
  
