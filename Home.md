@@ -9,8 +9,9 @@ Uwe A. Schneider
 * [Credits](https://github.com/uwe-schneider/gnuplotxyz/wiki#credits)
 * [Description](https://github.com/uwe-schneider/gnuplotxyz/wiki/#description)
 * [Download and Installation](https://github.com/uwe-schneider/gnuplotxyz/wiki/#download-and-installation)
-* [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#2d-plots)
-* [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)
+* [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#2d-plots)
+* [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)
+* [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
 * [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#modification)
@@ -164,7 +165,7 @@ After loop:
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
-## 3D Syntax  
+## 3D Plots  
 ### 3D - No loop
 
 The data to be graphed as 3D-plot must be contained in a four-dimensional parameter, i.e. a parameter with four indexes. The elements in the first argument determine the different planes in a plot. The elements in the second argument determine the number of x-axis values. The number of elements in the third argument determines the number of y-axis values. The order of the elements in the second and third index determines how the different data points pertaining to one plane are connected. The remaining argument (fourth index) must contain at least three set elements of which one represents the x-axis, another one the y-axis coordinate, and a third one the z-axis coordinate.
