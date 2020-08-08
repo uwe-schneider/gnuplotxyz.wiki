@@ -211,7 +211,7 @@ The basic syntax is
 
 `$setglobal gp_multiplot yes`
 
-`$setglobal gp_multiplotlayout <row plots>,<column plots>`
+`$setglobal gp_multiplotlayout <number of rows>,<number of columns>`
 
 `$libinclude gnuplotyxyz <parameter>`
 
@@ -221,14 +221,15 @@ The basic syntax is
 
 `$libinclude gnuplotyxyz multiplot`
 
-This sequence of commands will all plot parameters between the `$setglobal gp_multiplot yes` and `$libinclude gnuplotyxyz multiplot` into a single multiplot. The statement `$libinclude gnuplotyxyz multiplot` executes the multiplot and also resets gp_multiplot to no.
+This sequence of commands will plot all parameters between the `$setglobal gp_multiplot yes` and `$libinclude gnuplotyxyz multiplot` into a single multiplot. The statement `$libinclude gnuplotyxyz multiplot` executes the multiplot and also resets gp_multiplot to no.
 
-Optional formatting can be done through 
+Optional multiplot formatting 
 
 `[$setglobal gp_multiplottitle <my multiplot title>]`
 
 `[$setglobal gp_multiplottitlefont <font name, font size>]`
 
+In addition, before every individual plot statement, one can use all other options. For example, one can switch on the legend only for one plot.
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
