@@ -52,7 +52,7 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Syntax  
-## 2D plots
+## 2D Plots
 
 Note, depending on how many data columns will be provided, gnuplot may use different calculations (see errorlines, errorbars)
 
@@ -202,6 +202,10 @@ After loop:
 
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Syntax](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-syntax)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
+
+## Multi Plots
+
+
 
 # Examples
 
