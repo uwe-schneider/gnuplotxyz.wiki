@@ -207,9 +207,7 @@ After loop:
 
 ## Multiplots
 
-!!! Currently being revised, working version expected by Sunday August 9, 2020 !!!
-
-The minimum syntax is to use
+The basic syntax is 
 
 `$setglobal gp_multiplot yes`
 
