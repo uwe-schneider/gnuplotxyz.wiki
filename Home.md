@@ -217,8 +217,6 @@ The basic syntax is
 
 more `<$libinclude gnuplotyxyz <parameter name>>` statements
 
-$libinclude gnuplotyxyz <parameter name>`
-
 `$libinclude gnuplotyxyz multiplot`
 
 This sequence of commands will plot all parameters between the `$setglobal gp_multiplot yes` and `$libinclude gnuplotyxyz multiplot` into a single multiplot. I have not tested how many plots gnuplot allows to combine. The statement `$libinclude gnuplotyxyz multiplot` executes the multiplot and also resets `gp_multiplot` to `no`.
