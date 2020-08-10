@@ -213,15 +213,15 @@ The basic syntax is
 
 `$setglobal gp_multiplotlayout <number of rows>,<number of columns>`
 
-`$libinclude gnuplotyxyz <parameter>`
+`$libinclude gnuplotyxyz <parameter name>`
 
-`$libinclude gnuplotyxyz <parameter2>`
+more `<$libinclude gnuplotyxyz <parameter name>>` statements
 
-`$libinclude gnuplotyxyz <parameter3>`
+$libinclude gnuplotyxyz <parameter name>`
 
 `$libinclude gnuplotyxyz multiplot`
 
-This sequence of commands will plot all parameters between the `$setglobal gp_multiplot yes` and `$libinclude gnuplotyxyz multiplot` into a single multiplot. The statement `$libinclude gnuplotyxyz multiplot` executes the multiplot and also resets gp_multiplot to no.
+This sequence of commands will plot all parameters between the `$setglobal gp_multiplot yes` and `$libinclude gnuplotyxyz multiplot` into a single multiplot. I have not tested how many plots gnuplot allows to combine. The statement `$libinclude gnuplotyxyz multiplot` executes the multiplot and also resets gp_multiplot to no.
 
 Optional multiplot formatting 
 
@@ -229,7 +229,7 @@ Optional multiplot formatting
 
 `[$setglobal gp_multiplottitlefont <font name, font size>]`
 
-In addition, before every individual plot statement, one can use all other options. For example, one can switch on the legend only for one plot.
+In addition, before every individual plot statement, one can use all other options. For example, one can switch on the legend only for one plot. To set up multiplots nicely, you have to experiment a bit with option. Particularly, try different values for gp_bmargin, gp_tmargin, gp_lmargin, gp_rmargin. In the title, you can add "\n". This causes a new line and will shift the position of the title. The same goes for axis titles (gp_xlabel, gp_ylabel). 
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
