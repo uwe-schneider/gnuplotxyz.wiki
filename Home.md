@@ -230,6 +230,15 @@ Optional multiplot formatting
 
 In addition, before every individual plot statement, one can use all other options. For example, one can show the legend for a particular plot but deactivate it for others (`$setglobal gp_key no`). To set up multiplots nicely, you have to experiment a bit with options. Particularly, try different values for `gp_bmargin`, `gp_tmargin`, `gp_lmargin`, `gp_rmargin`. In the title, you can add `\n`. This causes a new line and will shift the position of the title. The same goes for axis titles (`gp_xlabel`, `gp_ylabel`). 
 
+## Spiderplots
+
+The basic syntax is 
+
+`$setglobal gp_style spiderplot`
+
+`$libinclude gnuplotxyz <2-dimensional parameter>`
+
+
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 
@@ -259,6 +268,8 @@ In addition, before every individual plot statement, one can use all other optio
 [Multi plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Multiplots)   Download [example_multiplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_multiplots.gms)
 
 [Multi plots 2](https://github.com/uwe-schneider/gnuplotxyz/wiki/Multiplots2)   Download [example_multiplots2.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_multiplots2.gms)
+
+[Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/spiderplots)   Download [example_spiderplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_spiderplots.gms)
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
