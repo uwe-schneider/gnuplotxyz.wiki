@@ -59,8 +59,7 @@
  
 `$setglobal gp_bmargin 5`
  
-## * switch key off or define kex locations
-## *$setglobal gp_key no
+## * define key locations
 `$setglobal gp_key 'at 1.5,1.3'`
  
 ## * line colors
