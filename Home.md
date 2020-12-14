@@ -44,7 +44,7 @@ Gnuplotxyz.gms is user friendly as only one single line is needed to produce a p
 
 # Download and Installation  
 
-1) Download and install the latest version of gnuplot for windows from [http://www.gnuplot.info/download.html](http://www.gnuplot.info/download.html). When installing make sure that the option "Add application directory to your PATH environment variable" is selected. (see below)
+1) Download and install the latest version of gnuplot for windows from [http://www.gnuplot.info/download.html](http://www.gnuplot.info/download.html). To plot spiderplots, download at least gnuplot 5.4. this version is currently available as test version. When installing make sure that the option "Add application directory to your PATH environment variable" is selected. (see below)
 
 ![](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/pathvariable.png)
 
