@@ -28,7 +28,7 @@ Other GAMS interfaces
 
 # Credits
 
-This software interface was largely developed by [Uwe Schneider ](https://www.fnu.uni-hamburg.de/en/staff/schneider.html). Credit goes also to [Bruce McCarl](http://agecon2.tamu.edu/people/faculty/mccarl-bruce/) who initiated the project and did some initial programming and to [Thomas Rutherford](http://www.mpsge.org/inclib/tools.htm). Tom's existing gnuplot interface provided useful guidance. Additional contributions were made by Michael Bussieck and Armin Pruessner from [GAMS Development Corporation](https://www.gams.com/). Thanks also to Hans-Bernhard Broeker from the [Gnuplot](http://www.gnuplot.info/) team.
+This software interface was largely developed by [Uwe Schneider ](https://www.fnu.uni-hamburg.de/en/staff/schneider.html). Credit goes also to [Bruce McCarl](http://agecon2.tamu.edu/people/faculty/mccarl-bruce/) who initiated the project in 1997 and did some initial programming and to [Thomas Rutherford](http://www.mpsge.org/inclib/tools.htm). Tom's existing gnuplot interface provided useful guidance. Additional contributions were made by Michael Bussieck and Armin Pruessner from [GAMS Development Corporation](https://www.gams.com/). Thanks also to Hans-Bernhard Broeker from the [Gnuplot](http://www.gnuplot.info/) team.
 
 There is (almost) no technical support. Bug reports/fixes are welcome. 
 
@@ -232,6 +232,7 @@ In addition, before every individual plot statement, one can use all other optio
 
 ## Spiderplots
 
+Important: Spider plots require gnuplot version 5.4.  
 The basic syntax is 
 
 `$setglobal gp_style spiderplot`
