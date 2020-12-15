@@ -73,7 +73,7 @@
  
 ![spiderplot_IAM_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/spiderplots/spiderplot_IAM_2.svg)
  
-## * Example 3
+## * Example 3:
 `$setglobal gp_style spiderplot`
  
 `$setglobal gp_grid spider                                                   !! change grid`
@@ -107,7 +107,7 @@
  
 ![spiderplot_experts_3](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/spiderplots/spiderplot_experts_3.svg)
  
-## * Example 4
+## * Example 4:
 `$setglobal gp_style spiderplot`
  
 `$setglobal gp_spider_range automax_ijk`
@@ -124,4 +124,12 @@
  
  
 ![spiderplot_experts_4](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/spiderplots/spiderplot_experts_4.svg)
+ 
+## * Example 5: Manually assign spider limits
+`$setglobal gp_paxis_max_3  150     !! the third ray is strength`
+ 
+`$libinclude gnuplotxyz spiderplot_experts`
+ 
+ 
+![spiderplot_experts_5](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/spiderplots/spiderplot_experts_5.svg)
  
