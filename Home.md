@@ -14,6 +14,7 @@ Uwe A. Schneider
 * [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)
 * [2D Loops](https://github.com/uwe-schneider/gnuplotxyz/wiki#2d---loop)
 * [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)
+* [Heatmaps](https://github.com/uwe-schneider/gnuplotxyz/wiki/Heat-Maps)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
 * [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#modification)
