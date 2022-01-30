@@ -20,7 +20,7 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_1.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_1.svg)
 
 ## * Figure 2 - Adjust margins to have color legend label appear
 `$setglobal gp_title "Heatmap 2 - Adjust margins and axis ranges"`
@@ -38,7 +38,7 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_2.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_2.svg)
 
 ## * Figure 3 - Change X Y Z Axis Arrangement
 `$setglobal gp_title "Heatmap 3 - X=Slope Y=Erosion Z=Length"`
@@ -58,7 +58,7 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_3.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_3.svg)
 
 `$dropglobal gp_ylabel`
 
@@ -82,7 +82,7 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_4.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_4.svg)
 
 ## * Figure 5 - Adjust color palette
 `$setglobal gp_title "Heatmap 5 - Adjust color palette"`
@@ -92,7 +92,7 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_5.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_5.svg)
 
 ## * Figure 6 - Adjust color palette
 `$setglobal gp_title "Heatmap 6 - Use reverse color palette"`
@@ -102,7 +102,7 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_6.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_6.svg)
 
 `$exit`
 
@@ -114,16 +114,12 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_pm3d\n(black-blue-red-yellow)".svg)
-
 `$setglobal gp_title "green-red-violet"`
 
 `$setglobal gp_palette rgb 3,11,6`
 
 `$libinclude gnuplotxyz Erosion_Data`
 
-
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_.svg)
 
 `$setglobal gp_title "ocean (green-blue-white)\ntry also other permutations"`
 
@@ -132,16 +128,12 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_(green-blue-white)\ntry.svg)
-
 `$setglobal gp_title "hot (black-red-yellow-white)"`
 
 `$setglobal gp_palette rgb 21,22,23`
 
 `$libinclude gnuplotxyz Erosion_Data`
 
-
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_(black-red-yellow-white)".svg)
 
 `$setglobal gp_title "color printable on gray\n(black-blue-violet-yellow-white)"`
 
@@ -150,16 +142,12 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_printable.svg)
-
 `$setglobal gp_title "rainbow (blue-green-yellow-red)"`
 
 `$setglobal gp_palette rgb 33,13,10`
 
 `$libinclude gnuplotxyz Erosion_Data`
 
-
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_(blue-green-yellow-red)".svg)
 
 `$setglobal gp_title "AFM hot (black-red-yellow-white)"`
 
@@ -168,16 +156,12 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_hot.svg)
-
 `$setglobal gp_title "HSV model\n(red-yellow-green-cyan-blue-magenta-red)"`
 
 `$setglobal gp_palette model HSV rgb 3,2,2`
 
 `$libinclude gnuplotxyz Erosion_Data`
 
-
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_model\n(red-yellow-green-cyan-blue-magenta-red)".svg)
 
 `$setglobal gp_title "gray palette"`
 
@@ -186,7 +170,3 @@
 `$libinclude gnuplotxyz Erosion_Data`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_heatmaps/Erosion_Data_palette".svg)
-
-## * Adjust labeloffset (default for heatmap is 1.5,0
-## *$setglobal gp_cblabeloffset 1.5,0
