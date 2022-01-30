@@ -1,5 +1,3 @@
-`$call copy gnuplotxyz.gms  %gams.sysdir%\inclib\gnuplotxyz.gms`
-
 `Sets Slope /S1*S10/, FallowLength /L1*L8/, DataItem /Slope,Length,Erosion/ ;`
 
 `Parameter Erosion_Data;`
