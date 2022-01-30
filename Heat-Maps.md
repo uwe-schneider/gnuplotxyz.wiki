@@ -94,7 +94,7 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/heatmaps/Erosion_Data_5.svg)
 
-## * Figure 6 - Adjust color palette
+## * Figure 6 - Reverse color palette
 `$setglobal gp_title "Heatmap 6 - Use reverse color palette"`
 
 `$setglobal gp_palette negative rgbformulae 34,35,36`
