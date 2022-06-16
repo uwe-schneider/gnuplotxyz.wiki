@@ -321,6 +321,14 @@ other terminal values for `gp_term` include `emf`, `gif`, `svg`, ... some option
 
 `gp_fixcolor_set`  (for keeping the same color over a set)
 
+
+## Colors
+
+Create your own color spectrum [Leonardo Colors](https://leonardocolor.io/)this 
+
+
+
+
 ## Axis
 
 `gp_x2axis`, `gp_y2axis`
