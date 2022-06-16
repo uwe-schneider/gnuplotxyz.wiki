@@ -324,10 +324,11 @@ other terminal values for `gp_term` include `emf`, `gif`, `svg`, ... some option
 
 ## Colors
 
-Create your own color spectrum [Leonardo Colors](https://leonardocolor.io/)this 
+Gnuplot works with palettes. 
+`gp_palette rgb 3,11,6`  
 
-
-
+You can create your own color spectrum [Leonardo Colors](https://leonardocolor.io/) 
+More info will be supplied (hopefully) soon.
 
 ## Axis
 
