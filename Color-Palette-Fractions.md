@@ -1,3 +1,5 @@
+`$setglobal gp_term svg`
+
 `Sets`
 
 `Country      /USA,Germany,Poland,Australia,Canada/`
@@ -58,7 +60,7 @@
 `$libinclude gnuplotxyz HistogramFigure`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_colorpalettefractions/HistogramFigure_1.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/HistogramFigure_1.svg)
 
 ## * Figure 2: green-red-violet Palette
 `$setglobal gp_palette rgb 3,11,6`
@@ -68,7 +70,7 @@
 `$libinclude gnuplotxyz HistogramFigure`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_colorpalettefractions/HistogramFigure_2.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/HistogramFigure_2.svg)
 
 ## * Figure 3: Change CB Range,Ocean (green-blue-white) Palette
 `$setglobal gp_palette rgb 23,28,3`
@@ -80,7 +82,7 @@
 `$libinclude gnuplotxyz HistogramFigure`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_colorpalettefractions/HistogramFigure_3.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/HistogramFigure_3.svg)
 
 ## * Figure 4: Traditional (black-blue-red-yellow) Palette
 `$setglobal gp_palette rgb 7,5,15`
@@ -96,7 +98,7 @@
 `$libinclude gnuplotxyz LineFigure Quantity Price`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_colorpalettefractions/LineFigure_4.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/LineFigure_4.svg)
 
 ## * Figure 5: Color Printable on Gray (black-blue-violet-yellow-white) Palette
 `$setglobal gp_palette rgb 30,31,32`
@@ -112,7 +114,7 @@
 `$libinclude gnuplotxyz HistogramFigure`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_colorpalettefractions/HistogramFigure_5.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/HistogramFigure_5.svg)
 
 ## * Figure 6: Switch off colorbox, AFM hot (black-red-yellow-white) Palette
 `$setglobal gp_colorbox no`
@@ -124,7 +126,7 @@
 `$libinclude gnuplotxyz HistogramFigure`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/example_colorpalettefractions/HistogramFigure_6.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/HistogramFigure_6.svg)
 
 ## * "hot (black-red-yellow-white)"
 ## *$setglobal gp_palette rgb 21,22,23
