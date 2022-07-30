@@ -127,10 +127,3 @@
 
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/colorpalettefractions/HistogramFigure_6.svg)
-
-## * "hot (black-red-yellow-white)"
-## *$setglobal gp_palette rgb 21,22,23
-## * "rainbow (blue-green-yellow-red)"
-## *$setglobal gp_palette rgb 33,13,10
-## * "gray palette"
-## *$setglobal gp_palette gray
