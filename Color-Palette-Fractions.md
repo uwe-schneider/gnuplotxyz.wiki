@@ -1,5 +1,3 @@
-`$setglobal gp_term svg`
-
 `Sets`
 
 `Country      /USA,Germany,Poland,Australia,Canada/`
