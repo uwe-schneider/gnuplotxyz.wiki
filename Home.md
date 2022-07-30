@@ -16,9 +16,9 @@ Uwe A. Schneider
 * [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki#spiderplots)
 * [Heatmaps](https://github.com/uwe-schneider/gnuplotxyz/wiki#Heat-Maps)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki#examples)
-* [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options)
-* [Colors](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/##colors)
-* [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#modification)
+* [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki#options)
+* [Colors](https://github.com/uwe-schneider/gnuplotxyz/wiki##colors)
+* [Modification](https://github.com/uwe-schneider/gnuplotxyz/wiki#modification)
 
 ***
 
