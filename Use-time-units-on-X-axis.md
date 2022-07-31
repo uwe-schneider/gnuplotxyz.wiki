@@ -31,4 +31,4 @@
 `$libinclude gnuplotxyz Data365`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/timeaxis/Data365_2.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/timeaxis/Data365_1.svg)
