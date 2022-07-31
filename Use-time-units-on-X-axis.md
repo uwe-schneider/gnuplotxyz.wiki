@@ -24,7 +24,10 @@
 
 `$setglobal gp_yrange 0:120`
 
+`$setglobal gp_title   "Figure 1: Show Month Labels instead of Days on X-Axis"`
+
 `$libinclude gnuplotxyz Data365`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/timeaxis/Data365_.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/timeaxis/Data365_1.svg)
+
