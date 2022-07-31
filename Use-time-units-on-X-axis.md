@@ -22,9 +22,13 @@
 
 `$setglobal gp_xrange '"1":"365"'`
 
-`$setglobal gp_xtics 'offset 3'`
+`$setglobal gp_xtics 'offset 1.5'`
 
-`$setglobal gp_yrange 0:120`
+`$setglobal gp_yrange 0:130`
+
+`$setglobal gp_font 'Times New Roman'`
+
+`$setglobal gp_fontsize 24`
 
 `$setglobal gp_title   "Figure 1: Show Month Labels instead of Days on X-Axis"`
 
