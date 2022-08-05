@@ -330,6 +330,7 @@ There are several options to change colors
 - change the color palette via `gp_palette`. There are several ways to define palettes as explained in the gnuplot documentation [set palette](http://gnuplot.info/docs_5.5/loc13465.html)
 - change the color box via `gp_colorbox` See gnuplot documentation [set colorbox](http://gnuplot.info/docs_5.5/loc10244.html)
 - change individual colors (line 1 to line 20) using [preprogrammed colors](https://htmlpreview.github.io/?https://raw.githubusercontent.com/uwe-schneider/gamstool-screenshots/master/colorchoices.htm)
+- automatically assign colors from a loaded palette to lines or bars using `$setglobal gp_loadpalette` with [Palettes defined by Hagen Wierstorf](https://github.com/Gnuplotting/gnuplot-palettes/blob/master/doc/overview.png) and `$setglobal gp_palette_fractions  <number>` to specify the number of lines/bars, `$setglobal gp_palette_min` and/or `$setglobal gp_palette_max` to define which range of the palette to use. If the palette colors should come in reverse order, then use `$setglobal gp_palette negative`
 - You can also create your own color spectrum using tools from the internet such as the [colorbrewer](https://colorbrewer2.org/) or [Leonardo Colors](https://leonardocolor.io/) 
 
 ## Axis
