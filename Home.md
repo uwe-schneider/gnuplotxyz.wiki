@@ -276,6 +276,10 @@ The basic syntax is
 
 [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/spiderplots)   Download [example_spiderplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_spiderplots.gms)
 
+[Heatmaps](https://github.com/uwe-schneider/gnuplotxyz/wiki/Heat-Maps)   Download [example_heatmaps.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_heatmaps.gms)
+
+
+
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
  
