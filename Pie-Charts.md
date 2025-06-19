@@ -63,14 +63,14 @@
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_3.svg)
 
 ## * Figure 4: piechart without color box
-`$setglobal gp_title "Figure 5: Piechart without Color Box"`
+`$setglobal gp_title "Figure 4: Piechart without Color Box"`
 
 `$setglobal gp_colorbox no`
 
 `$libinclude gnuplotxyz cityshare`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_5.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_4.svg)
 
 ## * Figure 5: piechart with custom colors
 `$setglobal gp_title "Figure 5: Piechart with custom colors"`
@@ -93,7 +93,7 @@
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_5.svg)
 
 ## * Figure 6: piechart with custom labels
-`$setglobal gp_title "Figure 5: Piechart with custom colors"`
+`$setglobal gp_title "Figure 6: Piechart with custom colors"`
 
 `$setglobal gp_label_2 '"Castles"   at 2.5,43.5 center front  textcolor rgb "black" font ",20"'`
 
@@ -108,5 +108,5 @@
 `$libinclude gnuplotxyz cityshare`
 
 
-![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_5.svg)
+![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_6.svg)
 
