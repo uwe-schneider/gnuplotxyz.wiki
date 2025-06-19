@@ -16,8 +16,8 @@
 
 `;`
 
-## * Figure 1: default piechart
-`$setglobal gp_title "Figure 1: Default Piechart"`
+## * Figure 1: Default Pie Chart
+`$setglobal gp_title "Figure 1: Default Pie Chart"`
 
 `$setglobal gp_style piechart`
 
@@ -26,8 +26,8 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_1.svg)
 
-## * Figure 2: default piechart
-`$setglobal gp_title "Figure 2: Piechart with different origin and radius"`
+## * Figure 2: Pie Chart with Different Origin and Radius
+`$setglobal gp_title "Figure 2: Pie Chart with Different Origin and Radius"`
 
 `$setglobal gp_xrange no`
 
@@ -44,8 +44,8 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_2.svg)
 
-## * Figure 3: piechart without borders and axis labels
-`$setglobal gp_title "Figure 3: Piechart without Borders and Axis Labels"`
+## * Figure 3: Pie Chart without Borders and Axis Labels
+`$setglobal gp_title "Figure 3: Pie Chart without Borders and Axis Labels"`
 
 `$setglobal gp_border no`
 
@@ -62,8 +62,8 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_3.svg)
 
-## * Figure 4: piechart without color box
-`$setglobal gp_title "Figure 4: Piechart without Color Box"`
+## * Figure 4: Pie Chart without Color Box
+`$setglobal gp_title "Figure 4: Pie Chart without Color Box"`
 
 `$setglobal gp_colorbox no`
 
@@ -72,8 +72,8 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_4.svg)
 
-## * Figure 5: piechart with custom colors
-`$setglobal gp_title "Figure 5: Piechart with custom colors"`
+## * Figure 5: Pie Chart with Custom Colors
+`$setglobal gp_title "Figure 5: Pie Chart with Custom Colors"`
 
 `$setglobal gp_custom_palette yes`
 
@@ -92,8 +92,8 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_5.svg)
 
-## * Figure 6: piechart with custom labels
-`$setglobal gp_title "Figure 6: Piechart with custom colors"`
+## * Figure 6: Pie Chart with Custom Labels
+`$setglobal gp_title "Figure 6: Pie Chart with Custom Labels"`
 
 `$setglobal gp_label_2 '"Castles"   at 2.5,43.5 center front  textcolor rgb "black" font ",20"'`
 
