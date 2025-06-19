@@ -15,6 +15,7 @@ Uwe A. Schneider
 * [2D Loops](https://github.com/uwe-schneider/gnuplotxyz/wiki#2d---loop)
 * [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki#spiderplots)
 * [Heatmaps](https://github.com/uwe-schneider/gnuplotxyz/wiki/Heat-Maps)
+* [Pie Charts](https://github.com/uwe-schneider/gnuplotxyz/wiki/Pie-Charts)
 * [Color Palette Fractions](https://github.com/uwe-schneider/gnuplotxyz/wiki/Color-Palette-Fractions)
 * [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki#examples)
 * [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki#options)
@@ -277,6 +278,9 @@ The basic syntax is
 [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/spiderplots)   Download [example_spiderplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_spiderplots.gms)
 
 [Heatmaps](https://github.com/uwe-schneider/gnuplotxyz/wiki/Heat-Maps)   Download [example_heatmaps.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_heatmaps.gms)
+
+[Pie Charts](https://github.com/uwe-schneider/gnuplotxyz/wiki/Pie-Charts)   Download [example_circles.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_circles.gms)
+
 
 
 
