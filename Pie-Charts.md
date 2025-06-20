@@ -64,18 +64,20 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_3.svg)
 
-## * Figure 4: Pie Chart without Color Box
-`$setglobal gp_title "Figure 4: Pie Chart without Color Box"`
+## * Figure 4: Pie Chart without Color Box, Key top right
+`$setglobal gp_title "Figure 4: Pie Chart without Color Box, Key top right"`
 
 `$setglobal gp_colorbox no`
+
+`$setglobal gp_key top right`
 
 `$libinclude gnuplotxyz cityshare`
 
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_4.svg)
 
-## * Figure 5: Pie Chart with Custom Colors, Key top right
-`$setglobal gp_title "Figure 5: Pie Chart with Custom Colors, Key top right"`
+## * Figure 5: Pie Chart with Custom Colors
+`$setglobal gp_title "Figure 5: Pie Chart with Custom Colors"`
 
 `$setglobal gp_custom_palette yes`
 
@@ -88,8 +90,6 @@
 `$setglobal gp_lc_4 darkorange`
 
 `$setglobal gp_lc_5 cornflowerblue`
-
-`$setglobal gp_key top right`
 
 `$libinclude gnuplotxyz cityshare`
 
