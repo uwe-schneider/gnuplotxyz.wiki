@@ -46,8 +46,8 @@
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_2.svg)
 
-## * Figure 3: Pie Chart without Borders and Axis Labels
-`$setglobal gp_title "Figure 3: Pie Chart without Borders and Axis Labels"`
+## * Figure 3: Pie Chart without Borders and Axis Labels, Key top right
+`$setglobal gp_title "Figure 3: Pie Chart without Borders and Axis Labels, Key top right"`
 
 `$setglobal gp_border no`
 
@@ -59,15 +59,15 @@
 
 `$setglobal gp_ytics  no`
 
+`$setglobal gp_key top right`
+
 `$libinclude gnuplotxyz cityshare`
 
 
 ![](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/circles/cityshare_3.svg)
 
-## * Figure 4: Pie Chart with Pattern fill, Key top right
-`$setglobal gp_title "Figure 4: Pie Chart with Pattern fill, Key top right"`
-
-`$setglobal gp_key top right`
+## * Figure 4: Pie Chart with Pattern fill
+`$setglobal gp_title "Figure 4: Pie Chart with Pattern fill"`
 
 `$setglobal gp_fill pattern 1`
 
