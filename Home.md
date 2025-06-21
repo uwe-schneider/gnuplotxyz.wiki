@@ -396,16 +396,26 @@ Step1: Open and examine the files "gnuplot.inp" and "gnuplot.dat" and determine 
 Step2: Create a new file, i.e. "test.gms", in the same directory where "gnuplot.inp" and "gnuplot.dat" are put. The file should have the following content:
 
 `* Call gnuplot and direct errors to a file`
+
 `$call "wgnuplot.exe -persist gnuplot.inp 2> gnuplot_errors.log"`
 
+
 `* Prepare errors to be shown in log window`
+
 `$echo "$log ----- Begin Gnuplot Messages ---- " > gnuplot_errors.gms`
+
 `$echo "$log '  ' " >> gnuplot_errors.gms`
+
 `$call awk "{print \"$log \" $0;}" gnuplot_errors.log >> gnuplot_errors.gms`
+
 `$echo "$log '  ' " >> gnuplot_errors.gms`
+
 `$echo "$log ----- End Gnuplot Messages ---- " >> gnuplot_errors.gms`
 
+
+
 `* Run GAMS to show error message in log`
+
 `$call gams gnuplot_errors.gms`
 
 
