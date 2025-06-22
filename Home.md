@@ -253,18 +253,21 @@ The basic syntax is
 The following table summarizes available graph types, required arguments, and basic syntax elements:
 
 
-| Graph Type           | Dimensions | First Argument (%1) | Second Argument (%2) | Third Argument (%3) | Fourth Argument (%4) | Style (`gp_style`)           |
-|----------------------|------------|---------------------|----------------------|---------------------|----------------------|------------------------------|
-| Line Graph           | 3          | <Parameter name>    | <X-Axis Element>     | <Y-Axis Element>    |                      | `lines` , `linespoints` etc. |
-| Scatter Plot         | 3          | <Parameter name>    | <X-Axis Element>     | <Y-Axis Element>    |                      | `points`                     |
-| 3d-Planes            | 4          | <Parameter name>    | <X-Axis Element>     | <Y-Axis Element>    | <Z-Axis Element>     |                              |
-| Histogram            | 2          | <Parameter name>    | –                    | –                   | –                    |                              |
-| Clustered Histogram  | 2          | <Parameter name>    | –                    | –                   | –                    |                              |
-| Spider Plot          | 2          | <Parameter name>    | –                    | –                   | –                    | `spiderplot`                 |
-| Heatmap              | 3          | <Parameter name>    | –                    | –                   | –                    | `heatmap`                    |
-| Pie Chart            | 1          | <Parameter name>    | –                    | –                   | –                    | `piechart`                   |
-| Sector Plot          | 2          | <Parameter name>    | –                    | –                   | –                    | `sectorplot`                 |
-| Function Plot        | -          | `funtion`           | –                    | –                   | –                    | `lines`, etc.                |
+| Graph Type           | Dimensions | First Argument (%1)    | Second Argument (%2)   | Third Argument (%3)    | Fourth Argument (%4)   | Style (`gp_style`)           |
+|----------------------|------------|------------------------|------------------------|------------------------|------------------------|------------------------------|
+| Line Graph           | 3          | &lt;Parameter name&gt; | &lt;X-Axis Element&gt; | &lt;Y-Axis Element&gt; |                        | `lines` , `linespoints` etc. |
+| Scatter Plot         | 3          | &lt;Parameter name&gt; | &lt;X-Axis Element&gt; | &lt;Y-Axis Element&gt; |                        | `points`                     |
+| 3d-Planes            | 4          | &lt;Parameter name&gt; | &lt;X-Axis Element&gt; | &lt;Y-Axis Element&gt; | &lt;Z-Axis Element&gt; |                              |
+| Histogram            | 2          | &lt;Parameter name&gt; | –                      | –                      | –                      |                              |
+| Clustered Histogram  | 2          | &lt;Parameter name&gt; | –                      | –                      | –                      |                              |
+| Spider Plot          | 2          | &lt;Parameter name&gt; | –                      | –                      | –                      | `spiderplot`                 |
+| Heatmap              | 3          | &lt;Parameter name&gt; | –                      | –                      | –                      | `heatmap`                    |
+| Pie Chart            | 1          | &lt;Parameter name&gt; | –                      | –                      | –                      | `piechart`                   |
+| Sector Plot          | 2          | &lt;Parameter name&gt; | –                      | –                      | –                      | `sectorplot`                 |
+| Function Plot        | -          | `funtion`              | –                      | –                      | –                      | `lines`, etc.                |
+
+
+
 
 
 
