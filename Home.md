@@ -45,27 +45,6 @@ Gnuplotxyz.gms allows users to plot data from GAMS runs in GNUPLOT.
 
 Gnuplotxyz.gms is user friendly as only one single line is needed to produce a plot. Nevertheless, many of the default options can be changed by using [optional statements](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options) as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
 
-To plot 
-
-
-
-Graph | Dimensions | First argument (%1) | Second argument (%2) | Third argument (%3) | Style (gp_style)
--- | -- | -- | -- | -- | --
-Line Graphs | 3 | <Parameter name> | <X-Axis Element> | <Y-Axis Element> |  
-Scatter Plots | 3 | <Parameter name> | <X-Axis Element> | <Y-Axis Element> |  
-Histograms | 2 | <Parameter name> | - | - |  
-Clustered Histogram | 3 | <Parameter name> | - | - |  
-Spider Plots | 2 | <Parameter name> | - | - | spiderplot
-Heatmaps | 3 | <Parameter name> | - | - | heatmap
-PieCharts | 1 | <Parameter name> | - | - | piechart
-Sector Plot | 2 | <Parameter name> | - | - | sectorplot
-Funtion Plots | - | Function | - | - |  
-
-
-
-
-
-
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
@@ -265,6 +244,29 @@ The basic syntax is
 `$setglobal gp_style spiderplot`
 
 `$libinclude gnuplotxyz <2-dimensional parameter>`
+
+
+The following table summarizes available graph types, required arguments, and basic syntax elements:
+
+
+| Graph Type           | Dimensions | First Argument (%1) | Second Argument (%2) | Third Argument (%3) | Fourth Argument (%4) | Style (`gp_style`)     |
+|----------------------|------------|---------------------|----------------------|---------------------|----------------------|------------------------|
+| Line Graph           | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `lines`                |
+| Scatter Plot         | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `points`               |
+| 3d-Planes            | 4          | Parameter name      | X-Axis Element       | Y-Axis Element      | Z-Axis Element       | `boxes`                |
+| Histogram            | 2          | Parameter name      | –                    | –                   | –                    | `boxes`                |
+| Clustered Histogram  | 2          | Parameter name      | –                    | –                   | –                    | `histogram`            |
+| Spider Plot          | 2          | Parameter name      | –                    | –                   | –                    | `spiderplot`           |
+| Heatmap              | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      | Y-Axis Element       | `heatmap`              |
+| Pie Chart            | 1          | Parameter name      | –                    | –                   | –                    | `piechart`             |
+| Sector Plot          | 2          | Parameter name      | –                    | –                   | –                    | `sectorplot`           |
+| Function Plot        | -          | Function            | –                    | –                   | –                    | `lines`, etc.          |
+
+To plot a specific graph type in Gnuplot via gnuplotxyz, you must provide the required arguments and follow the correct syntax for that plot style. Each graph type may require a different number of parameter dimensions and specific plotting options. Detailed, documented examples are available on this wiki to guide you through the process for each graph type.
+
+
+
+
 
 
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
