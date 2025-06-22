@@ -45,6 +45,28 @@ Gnuplotxyz.gms allows users to plot data from GAMS runs in GNUPLOT.
 
 Gnuplotxyz.gms is user friendly as only one single line is needed to produce a plot. Nevertheless, many of the default options can be changed by using [optional statements](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options) as illustrated below. In addition, one can modify the gnuplotxyz.gms file for personal needs and preferences.  
 
+To plot 
+
+
+
+Graph | Dimensions | First argument (%1) | Second argument (%2) | Third argument (%3) | Style (gp_style)
+-- | -- | -- | -- | -- | --
+Line Graphs | 3 | <Parameter name> | <X-Axis Element> | <Y-Axis Element> |  
+Scatter Plots | 3 | <Parameter name> | <X-Axis Element> | <Y-Axis Element> |  
+Histograms | 2 | <Parameter name> | - | - |  
+Clustered Histogram | 3 | <Parameter name> | - | - |  
+Spider Plots | 2 | <Parameter name> | - | - | spiderplot
+Heatmaps | 3 | <Parameter name> | - | - | heatmap
+PieCharts | 1 | <Parameter name> | - | - | piechart
+Sector Plot | 2 | <Parameter name> | - | - | sectorplot
+Funtion Plots | - | Function | - | - |  
+
+
+
+
+
+
+
 ([Home](https://github.com/uwe-schneider/gnuplotxyz/wiki/#gnuplotxyzgms)  [2D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/#2d-plots)  [3D Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#3d-plots)  [Multi-Plots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#multiplots)  [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#spiderplots)  [Examples](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#examples)  [Options](https://github.com/uwe-schneider/gnuplotxyz/wiki/Home/#options))
 
 # Download and Installation  
