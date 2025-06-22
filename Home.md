@@ -246,6 +246,9 @@ The basic syntax is
 `$libinclude gnuplotxyz <2-dimensional parameter>`
 
 
+
+# Graph Type Summary
+
 The following table summarizes available graph types, required arguments, and basic syntax elements:
 
 
