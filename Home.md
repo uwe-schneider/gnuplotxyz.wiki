@@ -255,7 +255,7 @@ The following table summarizes available graph types, required arguments, and ba
 
 | Graph Type           | Dimensions | First Argument (%1) | Second Argument (%2) | Third Argument (%3) | Fourth Argument (%4) | Style (`gp_style`)      |
 |----------------------|------------|---------------------|----------------------|---------------------|----------------------|-------------------------|
-| Line Graph           | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `lines` , `linespoints` |
+| Line Graph           | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `lines` , `linespoints`, etc. |
 | Scatter Plot         | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `points`                |
 | 3d-Planes            | 4          | Parameter name      | X-Axis Element       | Y-Axis Element      | Z-Axis Element       | `boxes`                 |
 | Histogram            | 2          | Parameter name      | –                    | –                   | –                    | `boxes`                 |
