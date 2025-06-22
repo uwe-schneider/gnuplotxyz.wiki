@@ -253,18 +253,18 @@ The basic syntax is
 The following table summarizes available graph types, required arguments, and basic syntax elements:
 
 
-| Graph Type           | Dimensions | First Argument (%1) | Second Argument (%2) | Third Argument (%3) | Fourth Argument (%4) | Style (`gp_style`)      |
-|----------------------|------------|---------------------|----------------------|---------------------|----------------------|-------------------------|
-| Line Graph           | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `lines` , `linespoints`, etc. |
-| Scatter Plot         | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `points`                |
-| 3d-Planes            | 4          | Parameter name      | X-Axis Element       | Y-Axis Element      | Z-Axis Element       | `boxes`                 |
-| Histogram            | 2          | Parameter name      | –                    | –                   | –                    | `boxes`                 |
-| Clustered Histogram  | 2          | Parameter name      | –                    | –                   | –                    | `histogram`             |
-| Spider Plot          | 2          | Parameter name      | –                    | –                   | –                    | `spiderplot`            |
-| Heatmap              | 3          | Parameter name      | –                    | –                   | –                    | `heatmap`               |
-| Pie Chart            | 1          | Parameter name      | –                    | –                   | –                    | `piechart`              |
-| Sector Plot          | 2          | Parameter name      | –                    | –                   | –                    | `sectorplot`            |
-| Function Plot        | -          | Function            | –                    | –                   | –                    | `lines`, etc.           |
+| Graph Type           | Dimensions | First Argument (%1) | Second Argument (%2) | Third Argument (%3) | Fourth Argument (%4) | Style (`gp_style`)           |
+|----------------------|------------|---------------------|----------------------|---------------------|----------------------|------------------------------|
+| Line Graph           | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `lines` , `linespoints` etc. |
+| Scatter Plot         | 3          | Parameter name      | X-Axis Element       | Y-Axis Element      |                      | `points`                     |
+| 3d-Planes            | 4          | Parameter name      | X-Axis Element       | Y-Axis Element      | Z-Axis Element       |                              |
+| Histogram            | 2          | Parameter name      | –                    | –                   | –                    |                              |
+| Clustered Histogram  | 2          | Parameter name      | –                    | –                   | –                    |                              |
+| Spider Plot          | 2          | Parameter name      | –                    | –                   | –                    | `spiderplot`                 |
+| Heatmap              | 3          | Parameter name      | –                    | –                   | –                    | `heatmap`                    |
+| Pie Chart            | 1          | Parameter name      | –                    | –                   | –                    | `piechart`                   |
+| Sector Plot          | 2          | Parameter name      | –                    | –                   | –                    | `sectorplot`                 |
+| Function Plot        | -          | Function            | –                    | –                   | –                    | `lines`, etc.                |
 
 
 
