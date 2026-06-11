@@ -310,7 +310,7 @@ To plot a specific graph type in Gnuplot via gnuplotxyz, you must provide the re
 
 [Spiderplots](https://github.com/uwe-schneider/gnuplotxyz/wiki/spiderplots)   Download [example_spiderplots.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_spiderplots.gms)
 
-[Whiskerbars](https://github.com/uwe-schneider/gnuplotxyz/wiki/whiskerbars)   Download [example_whiskerbarss.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_whiskerbars.gms)
+[Whiskerbars](https://github.com/uwe-schneider/gnuplotxyz/wiki/whiskerbars)   Download [example_whiskerbars.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_whiskerbars.gms)
 
 [Heatmaps](https://github.com/uwe-schneider/gnuplotxyz/wiki/Heat-Maps)   Download [example_heatmaps.gms](https://raw.githubusercontent.com/uwe-schneider/gnuplotxyz/master/examples/example_heatmaps.gms)
 
