@@ -16,6 +16,8 @@
 
 `;`
 
+`Parameter CropYield_Data2(Management,Crop,AxisItem);`
+
 `Table CropYield_Data(Crop,Management,AxisItem)`
 
 `                                    Mean      Median      StdDev         Min         Max      Qutl25      Qutl75      95Conf         SEM      Sample`
@@ -94,15 +96,21 @@
 
 `;`
 
-`$setglobal gp_lc_1 black`
+`CropYield_Data2(Management,Crop,AxisItem)`
 
-`$setglobal gp_lc_2 gold`
+` = CropYield_Data(Crop,Management,AxisItem);`
+
+`$setglobal gp_lc_2 black`
+
+`$setglobal gp_lc_1 gold`
 
 `$setglobal gp_lc_3 darkorange3`
 
 `$setglobal gp_lc_4 sienna`
 
 `$setglobal gp_lc_5 khaki`
+
+`$setglobal gp_hexmedcol_5 1E90FF`
 
 `$setglobal gp_lc_6 forestgreen`
 
@@ -132,4 +140,11 @@
 
 
 ![CropYield_Data_1](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/whiskerbars/CropYield_Data_1.svg)
+
+`$setglobal gp_key top right`
+
+`$libinclude gnuplotxyz CropYield_Data2 Min Qutl25 Median Qutl75 Max`
+
+
+![CropYield_Data2_2](https://github.com/uwe-schneider/gnuplotxyz/blob/master/examples/whiskerbars/CropYield_Data2_2.svg)
 
